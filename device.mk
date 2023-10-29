@@ -35,6 +35,7 @@ PRODUCT_PACKAGES += \
     ApertureOverlayDevice \
     FrameworkResOverlayDevice \
     SettingsProviderOverlayDevice \
+    SettingsOverlayDevice \
     SystemUIOverlayDevice \
     WiFiOverlayDevice
 
