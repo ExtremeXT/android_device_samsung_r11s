@@ -2,10 +2,3 @@ on post-fs-data
     chmod 0660 /dev/btpower
     chown bluetooth system /dev/btpower
     mkdir /data/vendor/ssrdump 0770 root system
-
-# TEEgris Firmware mounting
-on early-init && property:ro.bootloader=S901BXXSIFYI3
-    mount none /vendor/tee/S901BXXSIFYI3 /vendor/tee bind
-
-on early-init && property:ro.bootloader=S901BXXSKGYK5
-    mount none /vendor/tee/S901BXXSKGYK5 /vendor/tee bind

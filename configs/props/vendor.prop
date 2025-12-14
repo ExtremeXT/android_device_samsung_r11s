@@ -2,7 +2,7 @@
 persist.sys.sf.hs_mode=3
 
 # Fingerprint
-ro.vendor.fingerprint.sensor_location=540|1760|130
+ro.vendor.fingerprint.sensor_location=540|1744|125
 
 # Wi-Fi
 ro.vendor.wifi.sap.interface=wlan1

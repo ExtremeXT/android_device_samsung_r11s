@@ -13,5 +13,5 @@
 
 <resources>
     <!-- Fingerprint sensor location -->
-    <fraction name="fingerprint_sensor_location_fraction_y">72.22%</fraction>
+    <fraction name="fingerprint_sensor_location_fraction_y">74.53%</fraction>
 </resources>
