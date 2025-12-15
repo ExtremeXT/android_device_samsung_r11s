@@ -28,12 +28,8 @@ namespace_imports = [
 
 blob_fixups: blob_fixups_user_type = {
     'vendor/lib64/hw/camera.s5e9925.so': blob_fixup()
-        .add_needed('libui_shim.so'),
-    'vendor/lib64/libexynoscamera3.so': blob_fixup()
         .add_needed('libui_shim.so')
-        .sig_replace('16 00 00 94 0B 00 00 14', '1F 20 03 D5 0B 00 00 14')
-        .sig_replace('92 FF FF 97 0B 00 00 14', '1F 20 03 D5 0B 00 00 14')
-        .sig_replace('88 02 00 36 21 0F 00 B0', '1F 20 03 D5 21 0F 00 B0'),
+        .add_needed('libshim_camera.so'),
     'vendor/lib64/sensors.sensorhub.so': blob_fixup()
         .remove_needed('libhidltransport.so')
         .add_needed('libutils-v32.so')
@@ -41,7 +37,7 @@ blob_fixups: blob_fixups_user_type = {
 }  # fmt: skip
 
 module = ExtractUtilsModule(
-    'r0s',
+    'r11s',
     'samsung',
     namespace_imports=namespace_imports,
     blob_fixups=blob_fixups,

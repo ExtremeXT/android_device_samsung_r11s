@@ -5,8 +5,8 @@
 //
 
 prebuilt_etc {
-    name: "init.r0s.rc",
+    name: "init.r11s.rc",
     relative_install_path: "init",
-    src: "init.r0s.rc",
+    src: "init.r11s.rc",
     vendor: true,
 }
