@@ -1,0 +1,101 @@
+diff --git a/extract-files.py b/extract-files.py
+index f95f34b..0d78887 100755
+--- a/extract-files.py
++++ b/extract-files.py
+@@ -16,6 +16,7 @@ from extract_utils.main import (
+ 
+ namespace_imports = [
+     'device/samsung/s5e9925-common',
++    'device/samsung/r11s',
+     'hardware/samsung',
+     'hardware/samsung_slsi-linaro/exynos',
+     'hardware/samsung_slsi-linaro/graphics',
+@@ -24,7 +25,7 @@ namespace_imports = [
+ 
+ blob_fixups: blob_fixups_user_type = {
+     'vendor/lib64/hw/camera.s5e9925.so': blob_fixup()
+-        .add_needed('libui_shim.so')
++        .replace_needed('libui.so', 'libui-v32.so')
+         .sig_replace('21 01 80 52 14 6F 01 94', '21 01 80 52 1F 20 03 D5')  # NOP SecCameraIPCtoRIL::enable m_sendRequest()
+         .sig_replace('21 01 80 52 C4 6E 01 94', '21 01 80 52 1F 20 03 D5'), # NOP SecCameraIPCtoRIL::disable m_sendRequest()
+     'vendor/lib64/sensors.sensorhub.so': blob_fixup()
+diff --git a/vndk/Android.bp b/vndk/Android.bp
+new file mode 100644
+index 0000000..e7ab9ad
+--- /dev/null
++++ b/vndk/Android.bp
+@@ -0,0 +1,58 @@
++//
++// Copyright (C) 2024 The LineageOS Project
++//
++// SPDX-License-Identifier: Apache-2.0
++//
++
++cc_prebuilt_library_shared {
++    name: "android.hardware.graphics.common-V2-ndk_platform",
++    strip: {
++        none: true,
++    },
++    target: {
++        android_arm64: {
++            srcs: [
++                "android.hardware.graphics.common-V2-ndk_platform.so",
++            ],
++            shared_libs: [
++                "libbinder_ndk",
++            ],
++        },
++    },
++    compile_multilib: "64",
++    prefer: true,
++}
++
++cc_prebuilt_library_shared {
++    name: "libui-v32",
++    strip: {
++        none: true,
++    },
++    target: {
++        android_arm64: {
++            srcs: [
++                "libui-v32.so",
++            ],
++            shared_libs: [
++                "android.hardware.graphics.allocator@2.0",
++                "android.hardware.graphics.allocator@3.0",
++                "android.hardware.graphics.allocator@4.0",
++                "android.hardware.graphics.common-V2-ndk_platform",
++                "android.hardware.graphics.common@1.2",
++                "android.hardware.graphics.mapper@2.0",
++                "android.hardware.graphics.mapper@2.1",
++                "android.hardware.graphics.mapper@3.0",
++                "android.hardware.graphics.mapper@4.0",
++                "libbase",
++                "libcutils",
++                "libgralloctypes",
++                "libhidlbase",
++                "liblog",
++                "libsync",
++                "libutils",
++            ],
++        },
++    },
++    compile_multilib: "64",
++    prefer: true,
++}
+diff --git a/vndk/android.hardware.graphics.common-V2-ndk_platform.so b/vndk/android.hardware.graphics.common-V2-ndk_platform.so
+new file mode 120000
+index 0000000..a1a85f2
+--- /dev/null
++++ b/vndk/android.hardware.graphics.common-V2-ndk_platform.so
+@@ -0,0 +1 @@
++../../../../prebuilts/vndk/v32/arm64/arch-arm-armv8-a/shared/vndk-sp/android.hardware.graphics.common-V2-ndk_platform.so
+\ No newline at end of file
+diff --git a/vndk/libui-v32.so b/vndk/libui-v32.so
+new file mode 120000
+index 0000000..1f082f0
+--- /dev/null
++++ b/vndk/libui-v32.so
+@@ -0,0 +1 @@
++../../../../prebuilts/vndk/v32/arm64/arch-arm-armv8-a/shared/vndk-core/libui.so
+\ No newline at end of file
