@@ -2,3 +2,10 @@ on post-fs-data
     chmod 0660 /dev/btpower
     chown bluetooth system /dev/btpower
     mkdir /data/vendor/ssrdump 0770 root system
+
+on init
+    # Fingerprint
+    write /sys/class/lcd/panel/mask_brightness 272
+
+on boot
+    chmod 0640 /efs/biometrics/meta/cell_id
