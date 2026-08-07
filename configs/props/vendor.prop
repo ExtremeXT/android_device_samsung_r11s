@@ -1,6 +1,7 @@
 # Fingerprint
-ro.vendor.fingerprint.sensor_location=540|1744|125
-ro.vendor.fingerprint.type=udfps
+ro.vendor.fingerprint.request_touch_event=true
+ro.vendor.fingerprint.sensor_location=540|2082|118
+ro.vendor.fingerprint.type=udfps_optical
 
 # Wi-Fi
 ro.vendor.wifi.sap.interface=wlan1

@@ -11,15 +11,17 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.bluetooth@1.0.vendor
 
-# Camera (ID 52 -> telephoto)
-$(call soong_config_set,samsungCameraVars,extra_ids,52)
+# Camera (ID 5 -> primary, ID 6 -> telephoto)
+$(call soong_config_set,samsungCameraVars,extra_ids,$(firstword 5,6))
 
 # Init
 PRODUCT_PACKAGES += \
-    init.r0s.rc
+    init.r11s.rc
 
 # NFC
-BOARD_HAVE_NXP_NFC := true
+PRODUCT_PACKAGES += \
+    android.hardware.nfc-service.sec \
+    android.hardware.secure_element-service.thales-st33
 
 # Overlays 
 PRODUCT_PACKAGES += \
@@ -35,6 +37,9 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/qcom-caf/wlan \
     hardware/qcom-caf/wlan/qcwcn
 
+# TEEgris
+$(call soong_config_set,s5e9925,modem_partition,sda18)
+
 # Wi-Fi
 PRODUCT_PACKAGES += \
     android.hardware.wifi-service \
@@ -47,4 +52,4 @@ PRODUCT_PACKAGES += \
 $(call inherit-product, device/samsung/s5e9925-common/device-common.mk)
 
 # Inherit from the proprietary version
-$(call inherit-product-if-exists, vendor/samsung/r0s/r0s-vendor.mk)
+$(call inherit-product-if-exists, vendor/samsung/r11s/r11s-vendor.mk)
