@@ -28,7 +28,9 @@ PRODUCT_PACKAGES += \
 # NFC
 PRODUCT_PACKAGES += \
     android.hardware.nfc-service.sec \
-    android.hardware.secure_element-service.thales-st33
+    android.hardware.secure_element-service.thales-st33 \
+    libnfc-sec-vendor.conf \
+    libse-gto-hal.conf
 
 # Overlays 
 PRODUCT_PACKAGES += \
