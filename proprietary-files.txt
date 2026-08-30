@@ -42,6 +42,9 @@ vendor/firmware/tfa98xx.cnt
 vendor/firmware/tsp_stm/fts5cu56a_r11s.bin
 vendor/firmware/tsp_synaptics/s3907_r11s.bin
 
+# Graphics
+vendor/lib64/libexynosgraphicbuffer.so:vendor/lib64/libexynosgraphicbuffer_camera.so;FIX_SONAME
+
 # NFC
 vendor/firmware/nfc/sec_s3nsen6_firmware.bin
 vendor/etc/nfc/sec_s3nsen6_hwreg.bin
@@ -225,3 +228,6 @@ vendor/firmware/qca6490/regdb.bin
 vendor/firmware/wlan-connection-roaming-backup.ini
 vendor/firmware/wlan-connection-roaming.ini
 vendor/firmware/wlan/qcom_cfg.ini
+
+# VNDK
+system/system_ext/apex/com.android.vndk.v31/lib64/libui.so:vendor/lib64/libui-v31.so;FIX_SONAME|8234cbe1aae673f8e100b37b5f660739d0812f55|a0e31eab23d6bc92d575162e017d40b89ea146a7

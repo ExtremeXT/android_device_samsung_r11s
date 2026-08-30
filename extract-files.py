@@ -23,7 +23,13 @@ namespace_imports = [
 ]
 
 blob_fixups: blob_fixups_user_type = {
+    'vendor/lib64/libui-v31.so': blob_fixup()
+        .replace_needed('android.hardware.graphics.common-V2-ndk_platform.so', 'android.hardware.graphics.common-V7-ndk.so'),
+    'vendor/lib64/libexynosgraphicbuffer_camera.so': blob_fixup()
+        .replace_needed('libui.so', 'libui-v31.so'),
     'vendor/lib64/hw/camera.s5e9925.so': blob_fixup()
+        .replace_needed('libexynosgraphicbuffer.so', 'libexynosgraphicbuffer_camera.so')
+        .replace_needed('libui.so', 'libui-v31.so')
         .sig_replace('21 01 80 52 14 6F 01 94', '21 01 80 52 1F 20 03 D5')  # NOP SecCameraIPCtoRIL::enable m_sendRequest()
         .sig_replace('21 01 80 52 C4 6E 01 94', '21 01 80 52 1F 20 03 D5'), # NOP SecCameraIPCtoRIL::disable m_sendRequest()
     (
