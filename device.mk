@@ -15,12 +15,7 @@ PRODUCT_PACKAGES += \
 
 # Camera
 $(call soong_config_set,samsungCameraVars,extra_ids,$(firstword 5,6))
-$(call soong_config_set_bool,samsungCameraVars,needs_sec_reserved_field,true)
-
-# Fingerprint
-$(call soong_config_set,samsungUdfpsVars,dim_layer_zorder,0xff)
-$(call soong_config_set,samsungUdfpsVars,udfps_zorder,0x100)
-$(call soong_config_set,surfaceflinger,udfps_lib,//hardware/samsung/fingerprint:libudfps_extension.samsung)
+#$(call soong_config_set_bool,samsungCameraVars,needs_sec_reserved_field,true)
 
 # Fingerprint
 $(call soong_config_set,samsungUdfpsVars,dim_layer_zorder,0xff)
