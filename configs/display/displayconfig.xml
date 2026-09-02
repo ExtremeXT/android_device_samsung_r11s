@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<displayConfiguration>
+    <screenBrightnessMap>
+        <point>
+            <value>0.0</value>
+            <nits>2</nits>
+        </point>
+        <point>
+            <value>0.0139</value>
+            <nits>6.6</nits>
+        </point>
+        <point>
+            <value>0.0398</value>
+            <nits>20.2</nits>
+        </point>
+        <point>
+            <value>0.1213</value>
+            <nits>79.6</nits>
+        </point>
+        <point>
+            <value>0.3777</value>
+            <nits>341.7</nits>
+        </point>
+        <point>
+            <value>0.4632</value>
+            <nits>444.9</nits>
+        </point>
+        <point>
+            <value>0.493</value>
+            <nits>482.3</nits>
+        </point>
+        <point>
+            <value>0.507</value>
+            <nits>500</nits>
+        </point>
+        <point>
+            <value>0.5089</value>
+            <nits>515.7</nits>
+        </point>
+        <point>
+            <value>0.5169</value>
+            <nits>523.5</nits>
+        </point>
+        <point>
+            <value>0.5348</value>
+            <nits>541.2</nits>
+        </point>
+        <point>
+            <value>0.5845</value>
+            <nits>590.2</nits>
+        </point>
+        <point>
+            <value>0.7336</value>
+            <nits>737.2</nits>
+        </point>
+        <point>
+            <value>1.0</value>
+            <nits>1000</nits>
+        </point>
+    </screenBrightnessMap>
+
+    <highBrightnessMode enabled="true">
+        <transitionPoint>0.507</transitionPoint>
+        <minimumLux>5000</minimumLux>
+        <timing>
+            <timeWindowSecs>0</timeWindowSecs> // Window in which we restrict HBM.
+            <timeMaxSecs>0</timeMaxSecs>        // Maximum time of HBM allowed in that window.
+            <timeMinSecs>0</timeMinSecs>         // Minimum time remaining required to switch
+        </timing>                                 //   HBM on for.
+    </highBrightnessMode>
+
+    <autoBrightness enabled="true">
+        <brighteningLightDebounceMillis>1000</brighteningLightDebounceMillis>
+        <darkeningLightDebounceMillis>2000</darkeningLightDebounceMillis>
+        <brighteningLightDebounceIdleMillis>-1</brighteningLightDebounceIdleMillis>
+        <darkeningLightDebounceIdleMillis>-1</darkeningLightDebounceIdleMillis>
+    </autoBrightness>
+
+    <hdrBrightnessConfig>
+        <brightnessMap>
+        </brightnessMap>
+        <brightnessIncreaseDebounceMillis>0</brightnessIncreaseDebounceMillis>
+        <screenBrightnessRampIncrease>-1.0</screenBrightnessRampIncrease>
+        <brightnessDecreaseDebounceMillis>0</brightnessDecreaseDebounceMillis>
+        <screenBrightnessRampDecrease>-1.0</screenBrightnessRampDecrease>
+    </hdrBrightnessConfig>
+
+    <lightSensor>
+        <type>com.samsung.sensor.autobrightness</type>
+        <name>STK31610 Auto Brightness Sensor</name>
+    </lightSensor>
+</displayConfiguration>

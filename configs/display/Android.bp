@@ -1,0 +1,12 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+prebuilt_etc {
+    filename: "display_id_4633128672291736000.xml",
+    name: "displayconfig.xml",
+    relative_install_path: "displayconfig",
+    src: "displayconfig.xml",
+    vendor: true,
+}
