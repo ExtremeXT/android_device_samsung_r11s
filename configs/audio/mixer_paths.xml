@@ -21,64 +21,44 @@
   <!-- Output volume stage -->
   <!-- media playback volume -->
   <path name="gain-media-handset">
-
     </path>
   <path name="gain-media-speaker">
-
     </path>
   <path name="gain-media-speaker-bottom">
-
     </path>
   <path name="gain-media-speaker-top">
-
     </path>
   <path name="gain-media-dsd64-headset">
-
     </path>
   <path name="gain-media-dsd128-headset">
-
     </path>
   <path name="gain-media-usb-headphone">
-
     </path>
   <path name="gain-media-usb-headset">
-
     </path>
   <path name="gain-media-async-usb-headphone">
-
     </path>
   <path name="gain-media-async-usb-headset">
-
     </path>
   <path name="gain-media-aux-digital">
-
     </path>
   <path name="gain-media-bt-a2dp-headphone">
-
     </path>
   <path name="gain-media-ble-headset">
-
     </path>
   <path name="gain-media-bt-sco-headset">
-
     </path>
   <path name="gain-media-bt-sco-headphone">
-
     </path>
   <path name="gain-media-rvp-bt-sco-headset">
-
     </path>
   <path name="gain-media-rvp-ext-bt-sco-headset">
-
     </path>
   <path name="gain-media-speaker-headset">
-
     </path>
   <path name="gain-media-speaker-bt-sco-headset">
-
     </path>
   <path name="gain-media-speaker-bottom-bt-sco-headset">
-
     </path>
   <path name="gain-media-speaker-rvp-bt-sco-headset">
     <path name="gain-media-speaker-bt-sco-headset"/>
@@ -93,63 +73,44 @@
     <path name="gain-media-speaker-bottom-bt-sco-headset"/>
   </path>
   <path name="gain-media-speaker-bt-a2dp-headphone">
-
     </path>
   <path name="gain-media-speaker-bottom-bt-a2dp-headphone">
-
     </path>
   <path name="gain-media-speaker-ble-headset">
-
     </path>
   <path name="gain-media-speaker-bottom-ble-headset">
-
     </path>
   <path name="gain-media-speaker-usb-headset">
-
     </path>
   <path name="gain-media-speaker-bottom-usb-headset">
-
     </path>
   <path name="gain-media-speaker-async-usb-headset">
-
     </path>
   <path name="gain-media-speaker-bottom-async-usb-headset">
-
     </path>
   <!-- Factory playback volume -->
   <path name="gain-factory-media-handset">
-
     </path>
   <path name="gain-factory-media-speaker-top">
-
     </path>
   <!-- Ringtone playback volume -->
   <path name="gain-ringtone-handset">
-
     </path>
   <path name="gain-ringtone-speaker">
-
     </path>
   <path name="gain-ringtone-speaker-bottom">
-
     </path>
   <path name="gain-ringtone-usb-headset">
-
     </path>
   <path name="gain-ringtone-async-usb-headset">
-
     </path>
   <path name="gain-ringtone-bt-sco-headset">
-
     </path>
   <path name="gain-ringtone-speaker-bt-sco-headset">
-
     </path>
   <path name="gain-ringtone-speaker-bottom-bt-sco-headset">
-
     </path>
   <path name="gain-ringtone-rvp-bt-sco-headset">
-
     </path>
   <path name="gain-ringtone-speaker-rvp-bt-sco-headset">
     <path name="gain-ringtone-speaker-bt-sco-headset"/>
@@ -158,7 +119,6 @@
     <path name="gain-ringtone-speaker-bottom-bt-sco-headset"/>
   </path>
   <path name="gain-ringtone-rvp-ext-bt-sco-headset">
-
     </path>
   <path name="gain-ringtone-speaker-rvp-ext-bt-sco-headset">
     <path name="gain-ringtone-speaker-bt-sco-headset"/>
@@ -167,748 +127,508 @@
     <path name="gain-ringtone-speaker-bottom-bt-sco-headset"/>
   </path>
   <path name="gain-ringtone-ble-headset">
-
     </path>
   <path name="gain-ringtone-speaker-ble-headset">
-
     </path>
   <path name="gain-ringtone-speaker-bottom-ble-headset">
-
     </path>
   <path name="gain-ringtone-speaker-usb-headset">
-
     </path>
   <path name="gain-ringtone-speaker-bottom-usb-headset">
-
     </path>
   <path name="gain-ringtone-speaker-async-usb-headset">
-
     </path>
   <path name="gain-ringtone-speaker-bottom-async-usb-headset">
-
     </path>
   <!-- Communication playback volume -->
   <path name="gain-communication-handset">
-
     </path>
   <path name="gain-communication-speaker">
-
     </path>
   <path name="gain-communication-speaker-bottom">
-
     </path>
   <path name="gain-communication-gaming-speaker">
-
     </path>
   <path name="gain-communication-gaming-speaker-bottom">
-
     </path>
   <path name="gain-communication-dex-speaker">
-
     </path>
   <path name="gain-communication-dex-speaker-bottom">
-
     </path>
   <path name="gain-communication-tv-speaker">
-
     </path>
   <path name="gain-communication-tv-speaker-bottom">
-
     </path>
   <path name="gain-communication-bt-sco-headset">
-
     </path>
   <path name="gain-communication-rvp-bt-sco-headset">
-
     </path>
   <path name="gain-communication-rvp-ext-bt-sco-headset">
-
     </path>
   <path name="gain-communication-usb-headset">
-
     </path>
   <path name="gain-communication-async-usb-headset">
-
     </path>
   <path name="gain-communication-ble-headset">
-
     </path>
   <!-- samsung voip playback volume -->
   <path name="gain-samsung_voip-handset">
-
     </path>
   <path name="gain-samsung_voip-speaker">
-
     </path>
   <path name="gain-samsung_voip-speaker-bottom">
-
     </path>
   <path name="gain-samsung_voip-dex-speaker">
-
     </path>
   <path name="gain-samsung_voip-dex-speaker-bottom">
-
     </path>
   <path name="gain-samsung_voip-bt-sco-headset">
-
     </path>
   <path name="gain-samsung_voip-usb-headset">
-
     </path>
   <path name="gain-samsung_voip-async-usb-headset">
-
     </path>
   <!-- samsung voip fmc playback volume -->
   <path name="gain-samsung_voip_fmc-handset">
-
     </path>
   <path name="gain-samsung_voip_fmc-speaker">
-
     </path>
   <path name="gain-samsung_voip_fmc-speaker-bottom">
-
     </path>
   <path name="gain-samsung_voip_fmc-dex-speaker">
-
     </path>
   <path name="gain-samsung_voip_fmc-dex-speaker-bottom">
-
     </path>
   <path name="gain-samsung_voip_fmc-bt-sco-headset">
-
     </path>
   <path name="gain-samsung_voip_fmc-rvp-bt-sco-headset">
-
     </path>
   <path name="gain-samsung_voip_fmc-rvp-ext-bt-sco-headset">
-
     </path>
   <path name="gain-samsung_voip_fmc-usb-headset">
-
     </path>
   <path name="gain-samsung_voip_fmc-async-usb-headset">
-
     </path>
   <path name="gain-samsung_voip_fmc-ble-headset">
-
     </path>
   <!-- voip playback volume -->
   <path name="gain-voip-handset">
-
     </path>
   <path name="gain-voip-speaker">
-
     </path>
   <path name="gain-voip-speaker-bottom">
-
     </path>
   <path name="gain-voip-dex-speaker">
-
     </path>
   <path name="gain-voip-dex-speaker-bottom">
-
     </path>
   <path name="gain-voip-bt-sco-headset">
-
     </path>
   <path name="gain-voip-rvp-bt-sco-headset">
-
     </path>
   <path name="gain-voip-rvp-ext-bt-sco-headset">
-
     </path>
   <path name="gain-voip-usb-headset">
-
     </path>
   <path name="gain-voip-async-usb-headset">
-
     </path>
   <path name="gain-voip-ble-headset">
-
     </path>
   <path name="gain-voip-aux-digital">
-
     </path>
   <!-- wificall nb playback volume -->
   <path name="gain-wificall_nb-handset">
-
     </path>
   <path name="gain-wificall_nb-speaker">
-
     </path>
   <path name="gain-wificall_nb-speaker-bottom">
-
     </path>
   <path name="gain-wificall_nb-dex-speaker">
-
     </path>
   <path name="gain-wificall_nb-dex-speaker-bottom">
-
     </path>
   <path name="gain-wificall_nb-bt-sco-headset">
-
     </path>
   <path name="gain-wificall_nb-rvp-bt-sco-headset">
-
     </path>
   <path name="gain-wificall_nb-rvp-ext-bt-sco-headset">
-
     </path>
   <path name="gain-wificall_nb-usb-headset">
-
     </path>
   <path name="gain-wificall_nb-async-usb-headset">
-
     </path>
   <path name="gain-wificall_nb-ble-headset">
-
     </path>
   <!-- wificall wb playback volume -->
   <path name="gain-wificall_wb-handset">
-
     </path>
   <path name="gain-wificall_wb-speaker">
-
     </path>
   <path name="gain-wificall_wb-speaker-bottom">
-
     </path>
   <path name="gain-wificall_wb-dex-speaker">
-
     </path>
   <path name="gain-wificall_wb-dex-speaker-bottom">
-
     </path>
   <path name="gain-wificall_wb-bt-sco-headset">
-
     </path>
   <path name="gain-wificall_wb-rvp-bt-sco-headset">
-
     </path>
   <path name="gain-wificall_wb-rvp-ext-bt-sco-headset">
-
     </path>
   <path name="gain-wificall_wb-usb-headset">
-
     </path>
   <path name="gain-wificall_wb-async-usb-headset">
-
     </path>
   <path name="gain-wificall_wb-ble-headset">
-
     </path>
   <!-- wificall evs playback volume -->
   <path name="gain-wificall_evs-handset">
-
     </path>
   <path name="gain-wificall_evs-speaker">
-
     </path>
   <path name="gain-wificall_evs-speaker-bottom">
-
     </path>
   <path name="gain-wificall_evs-dex-speaker">
-
     </path>
   <path name="gain-wificall_evs-dex-speaker-bottom">
-
     </path>
   <path name="gain-wificall_evs-bt-sco-headset">
-
     </path>
   <path name="gain-wificall_evs-rvp-bt-sco-headset">
-
     </path>
   <path name="gain-wificall_evs-rvp-ext-bt-sco-headset">
-
     </path>
   <path name="gain-wificall_evs-usb-headset">
-
     </path>
   <path name="gain-wificall_evs-async-usb-headset">
-
     </path>
   <path name="gain-wificall_evs-ble-headset">
-
     </path>
   <!-- Video call playback volume -->
   <path name="gain-video_call-handset">
-
     </path>
   <path name="gain-video_call-speaker">
-
     </path>
   <path name="gain-video_call-speaker-bottom">
-
     </path>
   <path name="gain-video_call-dex-speaker">
-
     </path>
   <path name="gain-video_call-dex-speaker-bottom">
-
     </path>
   <path name="gain-video_call-bt-sco-headset">
-
     </path>
   <path name="gain-video_call-rvp-bt-sco-headset">
-
     </path>
   <path name="gain-video_call-rvp-ext-bt-sco-headset">
-
     </path>
   <path name="gain-video_call-usb-headset">
-
     </path>
   <path name="gain-video_call-async-usb-headset">
-
     </path>
   <path name="gain-video_call-ble-headset">
-
     </path>
   <!-- CP Call Output volume -->
   <!-- NB volume -->
   <path name="gain-incall_nb-handset">
-
     </path>
   <path name="gain-incall_nb-speaker">
-
     </path>
   <path name="gain-incall_nb-speaker-bottom">
-
     </path>
   <path name="gain-incall_nb-dex-speaker">
-
     </path>
   <path name="gain-incall_nb-dex-speaker-bottom">
-
     </path>
   <path name="gain-incall_nb-bt-sco-headset">
-
     </path>
   <path name="gain-incall_nb-rvp-bt-sco-headset">
-
     </path>
   <path name="gain-incall_nb-rvp-ext-bt-sco-headset">
-
     </path>
   <path name="gain-incall_nb-usb-headset">
-
     </path>
   <path name="gain-incall_nb-async-usb-headset">
-
     </path>
   <path name="gain-incall_nb-ble-headset">
-
     </path>
   <path name="gain-incall_nb-hearing-aid">
-
     </path>
   <!-- WB volume -->
   <path name="gain-incall_wb-handset">
-
     </path>
   <path name="gain-incall_wb-speaker">
-
     </path>
   <path name="gain-incall_wb-speaker-bottom">
-
     </path>
   <path name="gain-incall_wb-dex-speaker">
-
     </path>
   <path name="gain-incall_wb-dex-speaker-bottom">
-
     </path>
   <path name="gain-incall_wb-bt-sco-headset">
-
     </path>
   <path name="gain-incall_wb-rvp-bt-sco-headset">
-
     </path>
   <path name="gain-incall_wb-rvp-ext-bt-sco-headset">
-
     </path>
   <path name="gain-incall_wb-usb-headset">
-
     </path>
   <path name="gain-incall_wb-async-usb-headset">
-
     </path>
   <path name="gain-incall_wb-ble-headset">
-
     </path>
   <path name="gain-incall_wb-hearing-aid">
-
     </path>
   <!-- VoLTE CP NB playback volume -->
   <path name="gain-volte_cp_nb-handset">
-
     </path>
   <path name="gain-volte_cp_nb-speaker">
-
     </path>
   <path name="gain-volte_cp_nb-speaker-bottom">
-
     </path>
   <path name="gain-volte_cp_nb-dex-speaker">
-
     </path>
   <path name="gain-volte_cp_nb-dex-speaker-bottom">
-
     </path>
   <path name="gain-volte_cp_nb-bt-sco-headset">
-
     </path>
   <path name="gain-volte_cp_nb-rvp-bt-sco-headset">
-
     </path>
   <path name="gain-volte_cp_nb-rvp-ext-bt-sco-headset">
-
     </path>
   <path name="gain-volte_cp_nb-usb-headset">
-
     </path>
   <path name="gain-volte_cp_nb-async-usb-headset">
-
     </path>
   <path name="gain-volte_cp_nb-ble-headset">
-
     </path>
   <path name="gain-volte_cp_nb-hearing-aid">
-
     </path>
   <!-- VoLTE VT CP NB playback volume -->
   <path name="gain-volte_vt_cp_nb-handset">
-
     </path>
   <path name="gain-volte_vt_cp_nb-speaker">
-
     </path>
   <path name="gain-volte_vt_cp_nb-speaker-bottom">
-
     </path>
   <path name="gain-volte_vt_cp_nb-dex-speaker">
-
     </path>
   <path name="gain-volte_vt_cp_nb-dex-speaker-bottom">
-
     </path>
   <path name="gain-volte_vt_cp_nb-bt-sco-headset">
-
     </path>
   <path name="gain-volte_vt_cp_nb-rvp-bt-sco-headset">
-
     </path>
   <path name="gain-volte_vt_cp_nb-rvp-ext-bt-sco-headset">
-
     </path>
   <path name="gain-volte_vt_cp_nb-usb-headset">
-
     </path>
   <path name="gain-volte_vt_cp_nb-async-usb-headset">
-
     </path>
   <path name="gain-volte_vt_cp_nb-ble-headset">
-
     </path>
   <path name="gain-volte_vt_cp_nb-hearing-aid">
-
     </path>
   <!-- VoLTE CP WB playback volume -->
   <path name="gain-volte_cp_wb-handset">
-
     </path>
   <path name="gain-volte_cp_wb-speaker">
-
     </path>
   <path name="gain-volte_cp_wb-speaker-bottom">
-
     </path>
   <path name="gain-volte_cp_wb-dex-speaker">
-
     </path>
   <path name="gain-volte_cp_wb-dex-speaker-bottom">
-
     </path>
   <path name="gain-volte_cp_wb-bt-sco-headset">
-
     </path>
   <path name="gain-volte_cp_wb-rvp-bt-sco-headset">
-
     </path>
   <path name="gain-volte_cp_wb-rvp-ext-bt-sco-headset">
-
     </path>
   <path name="gain-volte_cp_wb-usb-headset">
-
     </path>
   <path name="gain-volte_cp_wb-async-usb-headset">
-
     </path>
   <path name="gain-volte_cp_wb-ble-headset">
-
     </path>
   <path name="gain-volte_cp_wb-hearing-aid">
-
     </path>
   <!-- VoLTE VT CP WB playback volume -->
   <path name="gain-volte_vt_cp_wb-handset">
-
     </path>
   <path name="gain-volte_vt_cp_wb-speaker">
-
     </path>
   <path name="gain-volte_vt_cp_wb-speaker-bottom">
-
     </path>
   <path name="gain-volte_vt_cp_wb-dex-speaker">
-
     </path>
   <path name="gain-volte_vt_cp_wb-dex-speaker-bottom">
-
     </path>
   <path name="gain-volte_vt_cp_wb-bt-sco-headset">
-
     </path>
   <path name="gain-volte_vt_cp_wb-rvp-bt-sco-headset">
-
     </path>
   <path name="gain-volte_vt_cp_wb-rvp-ext-bt-sco-headset">
-
     </path>
   <path name="gain-volte_vt_cp_wb-usb-headset">
-
     </path>
   <path name="gain-volte_vt_cp_wb-async-usb-headset">
-
     </path>
   <path name="gain-volte_vt_cp_wb-ble-headset">
-
     </path>
   <path name="gain-volte_vt_cp_wb-hearing-aid">
-
     </path>
   <!-- EVS volume -->
   <path name="gain-volte_cp_evs-handset">
-
     </path>
   <path name="gain-volte_cp_evs-speaker">
-
     </path>
   <path name="gain-volte_cp_evs-speaker-bottom">
-
     </path>
   <path name="gain-volte_cp_evs-dex-speaker">
-
     </path>
   <path name="gain-volte_cp_evs-dex-speaker-bottom">
-
     </path>
   <path name="gain-volte_cp_evs-bt-sco-headset">
-
     </path>
   <path name="gain-volte_cp_evs-rvp-bt-sco-headset">
-
     </path>
   <path name="gain-volte_cp_evs-rvp-ext-bt-sco-headset">
-
     </path>
   <path name="gain-volte_cp_evs-usb-headset">
-
     </path>
   <path name="gain-volte_cp_evs-async-usb-headset">
-
     </path>
   <path name="gain-volte_cp_evs-ble-headset">
-
     </path>
   <path name="gain-volte_cp_evs-hearing-aid">
-
     </path>
   <!-- EVS VT volume -->
   <path name="gain-volte_vt_cp_evs-handset">
-
     </path>
   <path name="gain-volte_vt_cp_evs-speaker">
-
     </path>
   <path name="gain-volte_vt_cp_evs-speaker-bottom">
-
     </path>
   <path name="gain-volte_vt_cp_evs-dex-speaker">
-
     </path>
   <path name="gain-volte_vt_cp_evs-dex-speaker-bottom">
-
     </path>
   <path name="gain-volte_vt_cp_evs-bt-sco-headset">
-
     </path>
   <path name="gain-volte_vt_cp_evs-rvp-bt-sco-headset">
-
     </path>
   <path name="gain-volte_vt_cp_evs-rvp-ext-bt-sco-headset">
-
     </path>
   <path name="gain-volte_vt_cp_evs-usb-headset">
-
     </path>
   <path name="gain-volte_vt_cp_evs-async-usb-headset">
-
     </path>
   <path name="gain-volte_vt_cp_evs-ble-headset">
-
     </path>
   <path name="gain-volte_vt_cp_evs-hearing-aid">
-
     </path>
   <!-- Packet Loopback output volume-->
   <path name="gain-loopback_packet-handset">
-
     </path>
   <path name="gain-loopback_packet-speaker">
-
     </path>
   <path name="gain-loopback_packet-speaker-bottom">
-
     </path>
   <path name="gain-loopback_packet-speaker-top">
-
     </path>
   <path name="gain-loopback_packet-usb-headset">
-
     </path>
   <path name="gain-loopback_packet-async-usb-headset">
-
     </path>
   <path name="gain-loopback_packet-lcia-handset">
-
     </path>
   <path name="gain-loopback_packet-internal-rx">
-
     </path>
   <path name="gain-loopback_packet-incallmusic-handset">
-
     </path>
   <path name="gain-loopback_packet-incallmusic-speaker">
-
     </path>
   <!-- Realtime Loopback output volume-->
   <path name="gain-realtimeloopback-handset">
-
     </path>
   <path name="gain-realtimeloopback-speaker">
-
     </path>
   <path name="gain-realtimeloopback-speaker-bottom">
-
     </path>
   <path name="gain-realtimeloopback-speaker-top">
-
     </path>
   <path name="gain-realtimeloopback-bt-sco-headset">
-
     </path>
   <path name="gain-realtimeloopback-rvp-bt-sco-headset">
-
     </path>
   <path name="gain-realtimeloopback-rvp-ext-bt-sco-headset">
-
     </path>
   <path name="gain-realtimeloopback-ble-headset">
-
     </path>
   <path name="gain-realtimeloopback-usb-headset">
-
     </path>
   <path name="gain-realtimeloopback-async-usb-headset">
-
     </path>
   <!-- TTY Mode volume-->
   <path name="gain-tty_mode-handset">
-
     </path>
   <path name="gain-tty_mode-usb-headset">
-
     </path>
   <path name="gain-tty_mode-async-usb-headset">
-
     </path>
   <!-- AP TTY Mode volume-->
   <path name="gain-ap_tty_mode-handset">
-
     </path>
   <path name="gain-ap_tty_mode-usb-headset">
-
     </path>
   <path name="gain-ap_tty_mode-async-usb-headset">
-
     </path>
   <!-- echo(rms) test output volume -->
   <path name="gain-echo_test-handset">
-
     </path>
   <path name="gain-echo_test-speaker">
-
     </path>
   <path name="gain-echo_test-speaker-bottom">
-
     </path>
   <path name="gain-echo_test-speaker-top">
-
     </path>
   <path name="gain-echo_thd_test-handset">
-
     </path>
   <path name="gain-echo_thd_test-speaker">
-
     </path>
   <path name="gain-echo_thd_test-speaker-bottom">
-
     </path>
   <path name="gain-echo_thd_test-speaker-top">
-
     </path>
   <!-- call forwarding output volume -->
   <path name="gain-call_forwarding_primary">
-
     </path>
   <path name="gain-karaoke-speaker">
-
     </path>
   <!-- FM radio volume -->
   <path name="gain-fm_radio-speaker">
-
     </path>
   <path name="gain-fm_radio-speaker-bottom">
-
     </path>
   <path name="gain-fm_radio-external">
-
     </path>
   <path name="gain-fm_radio-usb-headset">
-
     </path>
   <path name="gain-fm_radio-async-usb-headset">
-
     </path>
   <path name="gain-fm_radio-bt-a2dp-headphone">
-
     </path>
   <path name="gain-usbfm_radio-speaker">
-
     </path>
   <path name="gain-usbfm_radio-speaker-bottom">
-
     </path>
   <path name="gain-usbfm_radio-external">
-
     </path>
   <path name="gain-usbfm_radio-usb-headset">
-
     </path>
   <path name="gain-usbfm_radio-bt-a2dp-headphone">
-
     </path>
   <path name="gain-remote_mic-mic">
     <ctl name="VTS DMIC GAIN MODE0" value="5397"/>
@@ -917,22 +637,16 @@
     <ctl name="VTS CONTROL DMIC AUD GAIN1" value="32"/>
   </path>
   <path name="gain-remote_mic-bt-sco-headset">
-
     </path>
   <path name="gain-remote_mic-rvp-bt-sco-headset">
-
     </path>
   <path name="gain-remote_mic-rvp-ext-bt-sco-headset">
-
     </path>
   <path name="gain-remote_mic-ble-headset">
-
     </path>
   <path name="gain-remote_mic-usb-headset">
-
     </path>
   <path name="gain-remote_mic-async-usb-headset">
-
     </path>
   <path name="gain-remote_mic-atune-mic">
     <ctl name="VTS DMIC GAIN MODE0" value="6168"/>
@@ -941,20 +655,15 @@
     <ctl name="VTS CONTROL DMIC AUD GAIN1" value="32"/>
   </path>
   <path name="gain-remote_mic-atune-bt-sco-headset">
-
     </path>
   <path name="gain-remote_mic-atune-usb-headset">
-
     </path>
   <path name="gain-remote_mic-atune-async-usb-headset">
-
     </path>
   <!-- Spectro Scenario volume -->
   <path name="gain-call_spectro">
-
     </path>
   <path name="gain-call_spectro-mic">
-
     </path>
   <!-- Input stage volume -->
   <!-- media input volume -->
@@ -980,22 +689,16 @@
     <path name="gain-media-mic"/>
   </path>
   <path name="gain-media-bt-sco-headset-in">
-
     </path>
   <path name="gain-media-rvp-bt-sco-headset-in">
-
     </path>
   <path name="gain-media-rvp-ext-bt-sco-headset-in">
-
     </path>
   <path name="gain-media-usb-headset-mic">
-
     </path>
   <path name="gain-media-async-usb-headset-mic">
-
     </path>
   <path name="gain-media-ble-headset-mic">
-
     </path>
   <!-- Karaoke Listenback MIC paths -->
   <path name="gain-listenback-mic">
@@ -1006,19 +709,14 @@
     <path name="gain-listenback-mic"/>
   </path>
   <path name="gain-listenback-usb-headset-mic">
-
     </path>
   <path name="gain-listenback-async-usb-headset-mic">
-
     </path>
   <path name="gain-listenback-bt-sco-headset-in">
-
     </path>
   <path name="gain-listenback-rvp-bt-sco-headset-in">
-
     </path>
   <path name="gain-listenback-rvp-ext-bt-sco-headset-in">
-
     </path>
   <!-- camcorder input volume -->
   <path name="gain-camcorder-mic">
@@ -1045,13 +743,10 @@
     <path name="gain-camcorder-mic"/>
   </path>
   <path name="gain-camcorder-usb-headset-mic">
-
     </path>
   <path name="gain-camcorder-async-usb-headset-mic">
-
     </path>
   <path name="gain-camcorder-ble-headset-mic">
-
     </path>
   <path name="gain-camcorder-multi-mic-bt-sco-headset-in">
     <ctl name="VTS DMIC GAIN MODE0" value="6168"/>
@@ -1084,22 +779,16 @@
     <path name="gain-recording-mic"/>
   </path>
   <path name="gain-recording-bt-sco-headset-in">
-
     </path>
   <path name="gain-recording-rvp-bt-sco-headset-in">
-
     </path>
   <path name="gain-recording-rvp-ext-bt-sco-headset-in">
-
     </path>
   <path name="gain-recording-usb-headset-mic">
-
     </path>
   <path name="gain-recording-async-usb-headset-mic">
-
     </path>
   <path name="gain-recording-ble-headset-mic">
-
     </path>
   <!-- interview input volume -->
   <path name="gain-interview-mic">
@@ -1126,24 +815,12 @@
   <path name="gain-performance-headphone-mic">
     <path name="gain-performance-mic"/>
   </path>
-  <path name="gain-performance-bt-sco-headset-in">
-
-    </path>
-  <path name="gain-performance-rvp-bt-sco-headset-in">
-
-    </path>
-  <path name="gain-performance-rvp-ext-bt-sco-headset-in">
-
-    </path>
-  <path name="gain-performance-usb-headset-mic">
-
-    </path>
-  <path name="gain-performance-async-usb-headset-mic">
-
-    </path>
-  <path name="gain-performance-ble-headset-mic">
-
-    </path>
+  <path name="gain-performance-bt-sco-headset-in">    </path>
+  <path name="gain-performance-rvp-bt-sco-headset-in">    </path>
+  <path name="gain-performance-rvp-ext-bt-sco-headset-in">    </path>
+  <path name="gain-performance-usb-headset-mic">    </path>
+  <path name="gain-performance-async-usb-headset-mic">    </path>
+  <path name="gain-performance-ble-headset-mic">    </path>
   <!-- recognition input volume -->
   <path name="gain-recognition-mic">
     <ctl name="VTS DMIC GAIN MODE0" value="3855"/>
@@ -1157,22 +834,16 @@
     <path name="gain-recognition-mic"/>
   </path>
   <path name="gain-recognition-bt-sco-headset-in">
-
     </path>
   <path name="gain-recognition-rvp-bt-sco-headset-in">
-
     </path>
   <path name="gain-recognition-rvp-ext-bt-sco-headset-in">
-
     </path>
   <path name="gain-recognition-usb-headset-mic">
-
     </path>
   <path name="gain-recognition-async-usb-headset-mic">
-
     </path>
   <path name="gain-recognition-ble-headset-mic">
-
     </path>
   <!-- bargein samsung input -->
   <path name="gain-bargein_samsung_engine-mic">
@@ -1185,19 +856,14 @@
     <path name="gain-bargein_samsung_engine-mic"/>
   </path>
   <path name="gain-bargein_samsung_engine-bt-sco-headset-in">
-
     </path>
   <path name="gain-bargein_samsung_engine-rvp-bt-sco-headset-in">
-
     </path>
   <path name="gain-bargein_samsung_engine-rvp-ext-bt-sco-headset-in">
-
     </path>
   <path name="gain-bargein_samsung_engine-usb-headset-mic">
-
     </path>
   <path name="gain-bargein_samsung_engine-async-usb-headset-mic">
-
     </path>
   <!-- interpreter -->
   <path name="gain-interpreter_conv-mic">
@@ -1207,16 +873,12 @@
     <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26"/>
   </path>
   <path name="gain-interpreter_conv-usb-headset-mic">
-
     </path>
   <path name="gain-interpreter_conv-async-usb-headset-mic">
-
     </path>
   <path name="gain-interpreter_listen-phone_mic">
-
     </path>
   <path name="gain-interpreter_listen-bt-a2dp-phone_mic">
-
     </path>
   <path name="gain-interpreter_listen-ble-phone_mic">
     <ctl name="VTS DMIC GAIN MODE0" value="6168"/>
@@ -1225,10 +887,8 @@
     <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26"/>
   </path>
   <path name="gain-interpreter_listen-usb-headset-phone_mic">
-
     </path>
   <path name="gain-interpreter_listen-async-usb-headset-phone_mic">
-
     </path>
   <!-- bargein external input volume-->
   <path name="gain-bargein_external_engine-mic">
@@ -1241,19 +901,14 @@
     <path name="gain-bargein_external_engine-mic"/>
   </path>
   <path name="gain-bargein_external_engine-bt-sco-headset-in">
-
     </path>
   <path name="gain-bargein_external_engine-rvp-bt-sco-headset-in">
-
     </path>
   <path name="gain-bargein_external_engine-rvp-ext-bt-sco-headset-in">
-
     </path>
   <path name="gain-bargein_external_engine-usb-headset-mic">
-
     </path>
   <path name="gain-bargein_external_engine-async-usb-headset-mic">
-
     </path>
   <!-- svoice/carmode samsung input volume -->
   <path name="gain-dualmic_samsung_engine-mic">
@@ -1266,19 +921,14 @@
     <path name="gain-dualmic_samsung_engine-mic"/>
   </path>
   <path name="gain-dualmic_samsung_engine-bt-sco-headset-in">
-
     </path>
   <path name="gain-dualmic_samsung_engine-rvp-bt-sco-headset-in">
-
     </path>
   <path name="gain-dualmic_samsung_engine-rvp-ext-bt-sco-headset-in">
-
     </path>
   <path name="gain-dualmic_samsung_engine-usb-headset-mic">
-
     </path>
   <path name="gain-dualmic_samsung_engine-async-usb-headset-mic">
-
     </path>
   <!-- svoice/carmode external input volume -->
   <path name="gain-dualmic_external_engine-mic">
@@ -1291,19 +941,14 @@
     <path name="gain-dualmic_external_engine-mic"/>
   </path>
   <path name="gain-dualmic_external_engine-bt-sco-headset-in">
-
     </path>
   <path name="gain-dualmic_external_engine-rvp-bt-sco-headset-in">
-
     </path>
   <path name="gain-dualmic_external_engine-rvp-ext-bt-sco-headset-in">
-
     </path>
   <path name="gain-dualmic_external_engine-usb-headset-mic">
-
     </path>
   <path name="gain-dualmic_external_engine-async-usb-headset-mic">
-
     </path>
   <!-- communication input volume -->
   <path name="gain-communication-handset-mic">
@@ -1364,62 +1009,44 @@
     <path name="gain-communication-handset-mic"/>
   </path>
   <path name="gain-communication-bt-sco-headset-in">
-
     </path>
   <path name="gain-communication-bt-sco-nrec-headset-in">
-
     </path>
   <path name="gain-communication-rvp-bt-sco-headset-in">
-
     </path>
   <path name="gain-communication-rvp-bt-sco-nrec-headset-in">
-
     </path>
   <path name="gain-communication-rvp-ext-bt-sco-headset-in">
-
     </path>
   <path name="gain-communication-rvp-ext-bt-sco-nrec-headset-in">
-
     </path>
   <path name="gain-communication-usb-headset-mic">
-
     </path>
   <path name="gain-communication-async-usb-headset-mic">
-
     </path>
   <path name="gain-communication-ble-headset-mic">
-
     </path>
   <!-- samsung voip input volume -->
   <path name="gain-samsung_voip-handset-mic">
-
     </path>
   <path name="gain-samsung_voip-speaker-mic">
-
     </path>
   <path name="gain-samsung_voip-speaker-bottom-mic">
-
     </path>
   <path name="gain-samsung_voip-dex-speaker-mic">
-
     </path>
   <path name="gain-samsung_voip-dex-speaker-bottom-mic">
-
     </path>
   <path name="gain-samsung_voip-headphone-mic">
     <path name="gain-samsung_voip-handset-mic"/>
   </path>
   <path name="gain-samsung_voip-bt-sco-headset-in">
-
     </path>
   <path name="gain-samsung_voip-bt-sco-nrec-headset-in">
-
     </path>
   <path name="gain-samsung_voip-usb-headset-mic">
-
     </path>
   <path name="gain-samsung_voip-async-usb-headset-mic">
-
     </path>
   <!-- samsung voip fmc input volume -->
   <path name="gain-samsung_voip_fmc-handset-mic">
@@ -1456,31 +1083,22 @@
     <path name="gain-samsung_voip_fmc-handset-mic"/>
   </path>
   <path name="gain-samsung_voip_fmc-bt-sco-headset-in">
-
     </path>
   <path name="gain-samsung_voip_fmc-bt-sco-nrec-headset-in">
-
     </path>
   <path name="gain-samsung_voip_fmc-rvp-bt-sco-headset-in">
-
     </path>
   <path name="gain-samsung_voip_fmc-rvp-bt-sco-nrec-headset-in">
-
     </path>
   <path name="gain-samsung_voip_fmc-rvp-ext-bt-sco-headset-in">
-
     </path>
   <path name="gain-samsung_voip_fmc-rvp-ext-bt-sco-nrec-headset-in">
-
     </path>
   <path name="gain-samsung_voip_fmc-usb-headset-mic">
-
     </path>
   <path name="gain-samsung_voip_fmc-async-usb-headset-mic">
-
     </path>
   <path name="gain-samsung_voip_fmc-ble-headset-mic">
-
     </path>
   <!-- voip input volume -->
   <path name="gain-voip-handset-mic">
@@ -1517,31 +1135,22 @@
     <path name="gain-voip-handset-mic"/>
   </path>
   <path name="gain-voip-bt-sco-headset-in">
-
     </path>
   <path name="gain-voip-bt-sco-nrec-headset-in">
-
     </path>
   <path name="gain-voip-rvp-bt-sco-headset-in">
-
     </path>
   <path name="gain-voip-rvp-bt-sco-nrec-headset-in">
-
     </path>
   <path name="gain-voip-rvp-ext-bt-sco-headset-in">
-
     </path>
   <path name="gain-voip-rvp-ext-bt-sco-nrec-headset-in">
-
     </path>
   <path name="gain-voip-usb-headset-mic">
-
     </path>
   <path name="gain-voip-async-usb-headset-mic">
-
     </path>
   <path name="gain-voip-ble-headset-mic">
-
     </path>
   <!-- wificall nb input volume -->
   <path name="gain-wificall_nb-handset-mic">
@@ -1578,31 +1187,22 @@
     <path name="gain-wificall_nb-handset-mic"/>
   </path>
   <path name="gain-wificall_nb-bt-sco-headset-in">
-
     </path>
   <path name="gain-wificall_nb-bt-sco-nrec-headset-in">
-
     </path>
   <path name="gain-wificall_nb-rvp-bt-sco-headset-in">
-
     </path>
   <path name="gain-wificall_nb-rvp-bt-sco-nrec-headset-in">
-
     </path>
   <path name="gain-wificall_nb-rvp-ext-bt-sco-headset-in">
-
     </path>
   <path name="gain-wificall_nb-rvp-ext-bt-sco-nrec-headset-in">
-
     </path>
   <path name="gain-wificall_nb-usb-headset-mic">
-
     </path>
   <path name="gain-wificall_nb-async-usb-headset-mic">
-
     </path>
   <path name="gain-wificall_nb-ble-headset-mic">
-
     </path>
   <!-- wificall wb input volume -->
   <path name="gain-wificall_wb-handset-mic">
@@ -1639,31 +1239,22 @@
     <path name="gain-wificall_wb-handset-mic"/>
   </path>
   <path name="gain-wificall_wb-bt-sco-headset-in">
-
     </path>
   <path name="gain-wificall_wb-bt-sco-nrec-headset-in">
-
     </path>
   <path name="gain-wificall_wb-rvp-bt-sco-headset-in">
-
     </path>
   <path name="gain-wificall_wb-rvp-bt-sco-nrec-headset-in">
-
     </path>
   <path name="gain-wificall_wb-rvp-ext-bt-sco-headset-in">
-
     </path>
   <path name="gain-wificall_wb-rvp-ext-bt-sco-nrec-headset-in">
-
     </path>
   <path name="gain-wificall_wb-usb-headset-mic">
-
     </path>
   <path name="gain-wificall_wb-async-usb-headset-mic">
-
     </path>
   <path name="gain-wificall_wb-ble-headset-mic">
-
     </path>
   <!-- wificall evs input volume -->
   <path name="gain-wificall_evs-handset-mic">
@@ -1700,31 +1291,22 @@
     <path name="gain-wificall_evs-handset-mic"/>
   </path>
   <path name="gain-wificall_evs-bt-sco-headset-in">
-
     </path>
   <path name="gain-wificall_evs-bt-sco-nrec-headset-in">
-
     </path>
   <path name="gain-wificall_evs-rvp-bt-sco-headset-in">
-
     </path>
   <path name="gain-wificall_evs-rvp-bt-sco-nrec-headset-in">
-
     </path>
   <path name="gain-wificall_evs-rvp-ext-bt-sco-headset-in">
-
     </path>
   <path name="gain-wificall_evs-rvp-ext-bt-sco-nrec-headset-in">
-
     </path>
   <path name="gain-wificall_evs-usb-headset-mic">
-
     </path>
   <path name="gain-wificall_evs-async-usb-headset-mic">
-
     </path>
   <path name="gain-wificall_evs-ble-headset-mic">
-
     </path>
   <!-- Video call input volume -->
   <path name="gain-video_call-handset-mic">
@@ -1761,31 +1343,22 @@
     <path name="gain-video_call-handset-mic"/>
   </path>
   <path name="gain-video_call-bt-sco-headset-in">
-
     </path>
   <path name="gain-video_call-bt-sco-nrec-headset-in">
-
     </path>
   <path name="gain-video_call-rvp-bt-sco-headset-in">
-
     </path>
   <path name="gain-video_call-rvp-bt-sco-nrec-headset-in">
-
     </path>
   <path name="gain-video_call-rvp-ext-bt-sco-headset-in">
-
     </path>
   <path name="gain-video_call-rvp-ext-bt-sco-nrec-headset-in">
-
     </path>
   <path name="gain-video_call-usb-headset-mic">
-
     </path>
   <path name="gain-video_call-async-usb-headset-mic">
-
     </path>
   <path name="gain-video_call-ble-headset-mic">
-
     </path>
   <!-- VoLTE VT CP NB input volume -->
   <path name="gain-volte_vt_cp_nb-handset-mic">
@@ -1822,22 +1395,16 @@
     <path name="gain-volte_vt_cp_nb-handset-mic"/>
   </path>
   <path name="gain-volte_vt_cp_nb-bt-sco-headset-in">
-
     </path>
   <path name="gain-volte_vt_cp_nb-rvp-bt-sco-headset-in">
-
     </path>
   <path name="gain-volte_vt_cp_nb-rvp-ext-bt-sco-headset-in">
-
     </path>
   <path name="gain-volte_vt_cp_nb-usb-headset-mic">
-
     </path>
   <path name="gain-volte_vt_cp_nb-async-usb-headset-mic">
-
     </path>
   <path name="gain-volte_vt_cp_nb-ble-headset-mic">
-
     </path>
   <path name="gain-volte_vt_cp_nb-hearing-aid-mic">
     <ctl name="VTS DMIC GAIN MODE0" value="6168"/>
@@ -1880,22 +1447,16 @@
     <path name="gain-volte_cp_nb-handset-mic"/>
   </path>
   <path name="gain-volte_cp_nb-bt-sco-headset-in">
-
     </path>
   <path name="gain-volte_cp_nb-rvp-bt-sco-headset-in">
-
     </path>
   <path name="gain-volte_cp_nb-rvp-ext-bt-sco-headset-in">
-
     </path>
   <path name="gain-volte_cp_nb-usb-headset-mic">
-
     </path>
   <path name="gain-volte_cp_nb-async-usb-headset-mic">
-
     </path>
   <path name="gain-volte_cp_nb-ble-headset-mic">
-
     </path>
   <path name="gain-volte_cp_nb-hearing-aid-mic">
     <ctl name="VTS DMIC GAIN MODE0" value="6168"/>
@@ -1938,19 +1499,14 @@
     <path name="gain-volte_cp_wb-handset-mic"/>
   </path>
   <path name="gain-volte_cp_wb-bt-sco-headset-in">
-
     </path>
   <path name="gain-volte_cp_wb-rvp-bt-sco-headset-in">
-
     </path>
   <path name="gain-volte_cp_wb-rvp-ext-bt-sco-headset-in">
-
     </path>
   <path name="gain-volte_cp_wb-usb-headset-mic">
-
     </path>
   <path name="gain-volte_cp_wb-async-usb-headset-mic">
-
     </path>
   <path name="gain-volte_cp_wb-hearing-aid-mic">
     <ctl name="VTS DMIC GAIN MODE0" value="6168"/>
@@ -1993,22 +1549,16 @@
     <path name="gain-volte_vt_cp_wb-handset-mic"/>
   </path>
   <path name="gain-volte_vt_cp_wb-bt-sco-headset-in">
-
     </path>
   <path name="gain-volte_vt_cp_wb-rvp-bt-sco-headset-in">
-
     </path>
   <path name="gain-volte_vt_cp_wb-rvp-ext-bt-sco-headset-in">
-
     </path>
   <path name="gain-volte_vt_cp_wb-usb-headset-mic">
-
     </path>
   <path name="gain-volte_vt_cp_wb-async-usb-headset-mic">
-
     </path>
   <path name="gain-volte_vt_cp_wb-ble-headset-mic">
-
     </path>
   <path name="gain-volte_vt_cp_wb-hearing-aid-mic">
     <ctl name="VTS DMIC GAIN MODE0" value="6168"/>
@@ -2051,22 +1601,16 @@
     <path name="gain-volte_cp_evs-handset-mic"/>
   </path>
   <path name="gain-volte_cp_evs-bt-sco-headset-in">
-
     </path>
   <path name="gain-volte_cp_evs-rvp-bt-sco-headset-in">
-
     </path>
   <path name="gain-volte_cp_evs-rvp-ext-bt-sco-headset-in">
-
     </path>
   <path name="gain-volte_cp_evs-usb-headset-mic">
-
     </path>
   <path name="gain-volte_cp_evs-async-usb-headset-mic">
-
     </path>
   <path name="gain-volte_cp_evs-ble-headset-mic">
-
     </path>
   <path name="gain-volte_cp_evs-hearing-aid-mic">
     <ctl name="VTS DMIC GAIN MODE0" value="6168"/>
@@ -2109,22 +1653,16 @@
     <path name="gain-volte_vt_cp_evs-handset-mic"/>
   </path>
   <path name="gain-volte_vt_cp_evs-bt-sco-headset-in">
-
     </path>
   <path name="gain-volte_vt_cp_evs-rvp-bt-sco-headset-in">
-
     </path>
   <path name="gain-volte_vt_cp_evs-rvp-ext-bt-sco-headset-in">
-
     </path>
   <path name="gain-volte_vt_cp_evs-usb-headset-mic">
-
     </path>
   <path name="gain-volte_vt_cp_evs-async-usb-headset-mic">
-
     </path>
   <path name="gain-volte_vt_cp_evs-ble-headset-mic">
-
     </path>
   <path name="gain-volte_vt_cp_evs-hearing-aid-mic">
     <ctl name="VTS DMIC GAIN MODE0" value="6168"/>
@@ -2168,22 +1706,16 @@
     <path name="gain-incall_nb-handset-mic"/>
   </path>
   <path name="gain-incall_nb-bt-sco-headset-in">
-
     </path>
   <path name="gain-incall_nb-rvp-bt-sco-headset-in">
-
     </path>
   <path name="gain-incall_nb-rvp-ext-bt-sco-headset-in">
-
     </path>
   <path name="gain-incall_nb-usb-headset-mic">
-
     </path>
   <path name="gain-incall_nb-async-usb-headset-mic">
-
     </path>
   <path name="gain-incall_nb-ble-headset-mic">
-
     </path>
   <path name="gain-incall_nb-hearing-aid-mic">
     <ctl name="VTS DMIC GAIN MODE0" value="6168"/>
@@ -2226,22 +1758,16 @@
     <path name="gain-incall_wb-handset-mic"/>
   </path>
   <path name="gain-incall_wb-bt-sco-headset-in">
-
     </path>
   <path name="gain-incall_wb-rvp-bt-sco-headset-in">
-
     </path>
   <path name="gain-incall_wb-rvp-ext-bt-sco-headset-in">
-
     </path>
   <path name="gain-incall_wb-usb-headset-mic">
-
     </path>
   <path name="gain-incall_wb-async-usb-headset-mic">
-
     </path>
   <path name="gain-incall_wb-ble-headset-mic">
-
     </path>
   <path name="gain-incall_wb-hearing-aid-mic">
     <ctl name="VTS DMIC GAIN MODE0" value="6168"/>
@@ -2290,17 +1816,14 @@
     <ctl name="VTS CONTROL DMIC AUD GAIN1" value="17"/>
   </path>
   <path name="gain-loopback_packet-usb-headset-mic">
-
     </path>
   <path name="gain-loopback_packet-async-usb-headset-mic">
-
     </path>
   <path name="gain-loopback_packet-internal-tx">
     <ctl name="VTS DMIC GAIN MODE0" value="6168"/>
     <ctl name="VTS CONTROL DMIC AUD GAIN0" value="16"/>
   </path>
   <path name="gain-loopback_packet-incallmusic-mic">
-
     </path>
   <!-- Realtime Loopback Input -->
   <path name="gain-realtimeloopback-mic">
@@ -2316,22 +1839,16 @@
     <ctl name="VTS CONTROL DMIC AUD GAIN2" value="3"/>
   </path>
   <path name="gain-realtimeloopback-bt-sco-headset-in">
-
     </path>
   <path name="gain-realtimeloopback-rvp-bt-sco-headset-in">
-
     </path>
   <path name="gain-realtimeloopback-rvp-ext-bt-sco-headset-in">
-
     </path>
   <path name="gain-realtimeloopback-ble-headset-mic">
-
     </path>
   <path name="gain-realtimeloopback-usb-headset-mic">
-
     </path>
   <path name="gain-realtimeloopback-async-usb-headset-mic">
-
     </path>
   <!-- TTY Mode Input volume -->
   <path name="gain-tty_mode-vco-mic">
@@ -2344,32 +1861,23 @@
     <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8"/>
   </path>
   <path name="gain-ap_tty_mode-usb-full-mic">
-
     </path>
   <path name="gain-ap_tty_mode-usb-hco-mic">
-
     </path>
   <path name="gain-ap_tty_mode-async-usb-full-mic">
-
     </path>
   <path name="gain-ap_tty_mode-async-usb-hco-mic">
-
     </path>
   <path name="gain-tty_mode-usb-full-mic">
-
     </path>
   <path name="gain-tty_mode-usb-hco-mic">
-
     </path>
   <path name="gain-tty_mode-async-usb-full-mic">
-
     </path>
   <path name="gain-tty_mode-async-usb-hco-mic">
-
     </path>
   <!-- call forwarding input volume -->
   <path name="gain-call_forwarding_primary-mic">
-
     </path>
   <!-- echo(rms) test input volume -->
   <path name="gain-echo_test-mic">
@@ -2453,7 +1961,7 @@
   <ctl name="ABOX UAIF0 Channel" value="2"/>
   <ctl name="ABOX UAIF0 Rate" value="48000"/>
   <ctl name="ABOX UAIF1 Width" value="32"/>
-  <ctl name="ABOX UAIF1 Channel" value="4"/>
+  <ctl name="ABOX UAIF1 Channel" value="2"/>
   <ctl name="ABOX UAIF1 Rate" value="48000"/>
   <ctl name="ABOX UAIF1 Extend BCLK" value="1"/>
   <ctl name="ABOX UAIF2 Width" value="16"/>
@@ -2527,6 +2035,10 @@
   <ctl name="ABOX SIFM5" value="WDMA"/>
   <ctl name="ABOX SIFM6" value="WDMA"/>
   <ctl name="ABOX SIFM7" value="WDMA"/>
+  <ctl name="ABOX SIFM8" value="WDMA"/>
+  <ctl name="ABOX SIFM9" value="WDMA"/>
+  <ctl name="ABOX SIFM10" value="WDMA"/>
+  <ctl name="ABOX SIFM11" value="WDMA"/>
   <ctl name="ABOX NSRC0" value="RESERVED"/>
   <ctl name="ABOX NSRC1" value="RESERVED"/>
   <ctl name="ABOX NSRC2" value="RESERVED"/>
@@ -2578,6 +2090,10 @@
   <ctl name="ABOX WDMA7 Channel" value="2"/>
   <ctl name="ABOX WDMA7 Rate" value="48000"/>
   <ctl name="ABOX WDMA7 Period" value="480"/>
+  <ctl name="ABOX WDMA10 Width" value="16"/>
+  <ctl name="ABOX WDMA10 Channel" value="2"/>
+  <ctl name="ABOX WDMA10 Rate" value="48000"/>
+  <ctl name="ABOX WDMA10 Period" value="480"/>
   <ctl name="ABOX RDMA2 Width" value="16"/>
   <ctl name="ABOX RDMA2 Channel" value="2"/>
   <ctl name="ABOX RDMA2 Rate" value="48000"/>
@@ -2595,10 +2111,8 @@
   <ctl name="ABOX RDMA5 Rate" value="48000"/>
   <ctl name="ABOX RDMA5 Period" value="480"/>
   <ctl name="ABOX RDMA5 Sync Mode" value="0"/>
-
   <ctl name="ABOX UDMA RD0 Channel" value="1"/>
   <ctl name="ABOX UDMA RD0 Expand" value="1"/>
-
   <!-- Considering fast-stream period-size 4ms, fade-out should be < 4ms-->
   <!-- (Max fade-out time)/volChg=frames i.e 0x800000/0x10000(65536)=0x80(128) frames -->
   <!-- fade-out time is (1000/48000)*128 = 2.66msec -->
@@ -2611,8 +2125,7 @@
   <ctl name="ABOX RDMA7 Channel" value="2"/>
   <ctl name="ABOX RDMA7 Rate" value="48000"/>
   <ctl name="ABOX RDMA7 Period" value="480"/>
-  <ctl name="ABOX SPUS ASRC7 Dummy Start" value="1"/>
-  <ctl name="ABOX RDMA7 Dummy Start" value="1"/>
+  <ctl name="ABOX RDMA7 Vol Change" value="20480"/>
   <ctl name="ABOX RDMA11 Vol Change" value="32768"/>
   <ctl name="ABOX RDMA11 Width" value="16"/>
   <ctl name="ABOX RDMA11 Channel" value="2"/>
@@ -2631,19 +2144,23 @@
   <!-- A-Box Default Configuration for others -->
   <ctl name="ABOX Audio Mode" value="NORMAL"/>
   <ctl name="ABOX SE Standalone" value="0"/>
+  <ctl name="ABOX DVTx Tx Mute" value="0"/>
+  <!-- 0:disabled / 1:RVP / 2:RVP EXT -->
+  <ctl name="ABOX BTSCO RVP MODE" value="0"/>
   <!-- VDSP default setting -->
   <ctl name="ABOX VDSP0" value="none"/>
   <ctl name="ABOX VDSP1" value="none"/>
   <ctl name="ABOX VDSP2" value="none"/>
-  <ctl name="ABOX VDSP3" value="none"/>
+  <ctl name="ABOX VDSP3" value="rdma2-vpcmout"/>
   <ctl name="ABOX VDSP4" value="none"/>
   <ctl name="ABOX VDSP5" value="none"/>
   <ctl name="ABOX VDSP6" value="none"/>
   <ctl name="ABOX VDSP7" value="none"/>
+  <ctl name="ABOX VDSP8" value="none"/>
   <!-- BD SRC components default setting -->
   <ctl name="ABOX BD_SRCCOM0_A" value="None"/>
   <ctl name="ABOX BD_SRCCOM1_A" value="None"/>
-  <ctl name="ABOX BD_SRCCOM2_A" value="None"/>
+  <ctl name="ABOX BD_SRCCOM2_A" value="VPCMOUT_DAI7"/>
   <ctl name="ABOX BD_SRCCOM3_A" value="None"/>
   <ctl name="ABOX BD_SRCCOM4_A" value="None"/>
   <ctl name="ABOX BD_SRCCOM5_A" value="None"/>
@@ -2655,6 +2172,7 @@
   <!-- RDMA component input initialized -->
   <ctl name="ABOX RDMA3_A" value="None"/>
   <ctl name="ABOX RDMA3_B" value="None"/>
+  <ctl name="ABOX RDMA3_2" value="VPCMOUT_DAI7"/>
   <ctl name="ABOX RDMA4_A" value="None"/>
   <ctl name="ABOX RDMA4_B" value="None"/>
   <ctl name="ABOX RDMA5_A" value="None"/>
@@ -2676,10 +2194,10 @@
   <ctl name="ABOX MCD_TXSE1_B" value="None"/>
   <ctl name="ABOX MCD_TXSE2_A" value="None"/>
   <ctl name="ABOX MCD_TXSE2_B" value="None"/>
-  <ctl name="ABOX MCD_LEA_ENC_A" value="None"/>
-  <ctl name="ABOX MCD_LEA_ENC_B" value="None"/>
-  <ctl name="ABOX MCD_LEA_DEC_A" value="None"/>
-  <ctl name="ABOX MCD_LEA_DEC_B" value="None"/>
+  <ctl name="ABOX LC3ENC_A" value="None"/>
+  <ctl name="ABOX LC3ENC_B" value="None"/>
+  <ctl name="ABOX LC3DEC_A" value="None"/>
+  <ctl name="ABOX LC3DEC_B" value="None"/>
   <!-- TDM Demux components default setting -->
   <ctl name="ABOX TDM_DEMUX0_A" value="None"/>
   <ctl name="ABOX TDM_DEMUX1_A" value="None"/>
@@ -2693,15 +2211,6 @@
   <ctl name="ABOX VPCMIN_DAI4_A" value="None"/>
   <ctl name="ABOX VPCMIN_DAI5_A" value="None"/>
   <ctl name="ABOX VPCMIN_DAI6_A" value="None"/>
-  <!-- Speaker AMP Configuration -->
-  <ctl name="RECEIVER Switch" value="0"/>
-  <ctl name="SPEAKER Switch" value="0"/>
-  <ctl name="Left AMP Enable Switch" value="0"/>
-  <ctl name="Right AMP Enable Switch" value="0"/>
-  <ctl name="Left ASPRX1 Slot Position" value="0"/>
-  <ctl name="Left ASPRX2 Slot Position" value="1"/>
-  <ctl name="Right ASPRX1 Slot Position" value="1"/>
-  <ctl name="Right ASPRX2 Slot Position" value="0"/>
   <!-- For External Codec -->
   <ctl name="DMIC1 Switch" value="0"/>
   <ctl name="DMIC2 Switch" value="0"/>
@@ -2712,43 +2221,14 @@
   <ctl name="VTS DMIC EN2" value="disable"/>
   <!-- A-Box wakelock default released -->
   <ctl name="ABOX Wakelock" value="0"/>
-  <!-- Cirrus CS35L41 Amp default configuration -->
-  <ctl name="Left DSP1 Firmware" value="Protection"/>
-  <ctl name="Left DSP1 Preload Switch" value="1"/>
-  <ctl name="Left PCM Source" value="DSP"/>
-  <ctl name="Left DSP RX2 Source" value="ASPRX1"/>
-  <ctl name="Left Boost Enable" value="Disabled"/>
-  <ctl name="Left AMP Enable Switch" value="0"/>
-  <ctl name="Left AMP Mute" value="Unmuted"/>
-  <ctl name="Left PCM Soft Ramp" value=".5ms"/>
-  <ctl name="Left VPBR Release Rate" value="5ms"/>
-  <ctl name="Left VPBR Wait" value="10ms"/>
-  <ctl name="Left VPBR Attack Rate" value="2.5us"/>
-  <ctl name="Left VPBR Attack Volume" value="1dB"/>
-  <ctl name="Left VPBR Max Attenuation" value="2"/>
-  <ctl name="Left VPBR Threshold 1" value="2.687"/>
-  <ctl name="Left VPBR Enable" value="Enabled"/>
-  <ctl name="Right DSP1 Firmware" value="Protection"/>
-  <ctl name="Right DSP1 Preload Switch" value="1"/>
-  <ctl name="Right PCM Source" value="DSP"/>
-  <ctl name="Right DSP RX2 Source" value="ASPRX1"/>
-  <ctl name="Right Boost Enable" value="Disabled"/>
-  <ctl name="Right AMP Enable Switch" value="0"/>
-  <ctl name="Right AMP Mute" value="Unmuted"/>
-  <ctl name="Right PCM Soft Ramp" value=".5ms"/>
-  <ctl name="Right VPBR Release Rate" value="5ms"/>
-  <ctl name="Right VPBR Wait" value="10ms"/>
-  <ctl name="Right VPBR Attack Rate" value="2.5us"/>
-  <ctl name="Right VPBR Attack Volume" value="1dB"/>
-  <ctl name="Right VPBR Max Attenuation" value="2"/>
-  <ctl name="Right VPBR Threshold 1" value="2.687"/>
-  <ctl name="Right VPBR Enable" value="Enabled"/>
-  <ctl name="Left ASPRX1 Slot Position" value="0"/>
-  <ctl name="Left ASPRX2 Slot Position" value="1"/>
-  <ctl name="Right ASPRX1 Slot Position" value="1"/>
-  <ctl name="Right ASPRX2 Slot Position" value="0"/>
-  <!-- Cirrus CS40L26 Amp default configuration -->
-  <ctl name="Haptics Source" value="Off"/>
+  <!-- Speaker AMP Configuration -->
+  <ctl name="SPK Profile" value="default"/>
+  <ctl name="SPK Active" id="0" value="0"/>
+  <!-- id="0" : Top -->
+  <ctl name="SPK Mute" id="0" value="0"/>
+  <ctl name="SPK Active" id="1" value="0"/>
+  <!-- id="1" : Bottom -->
+  <ctl name="SPK Mute" id="1" value="0"/>
   <!-- Serial_LIF Mic channel mapping -->
   <ctl name="VTS Channel Map0" value="0"/>
   <ctl name="VTS Channel Map1" value="2"/>
@@ -2864,6 +2344,13 @@
   <path name="route-sifs0-to-nsrc6">
     <ctl name="ABOX NSRC6" value="SIFS0"/>
   </path>
+  <path name="route-sifs0-to-nsrc9">
+    <ctl name="ABOX NSRC9" value="SIFS0"/>
+  </path>
+  <path name="route-sifs1-to-nsrc0-bridge">
+    <ctl name="ABOX NSRC0 Bridge" value="1"/>
+    <ctl name="ABOX NSRC0" value="SIFS1"/>
+  </path>
   <path name="route-sifs1-to-uaif1">
     <ctl name="ABOX UAIF1 SPK" value="SIFS1"/>
   </path>
@@ -2898,8 +2385,21 @@
   <path name="route-sifs4-to-nsrc4">
     <ctl name="ABOX NSRC4" value="SIFS4"/>
   </path>
+  <path name="route-sifs0-to-nsrc6-bridge">
+    <ctl name="ABOX NSRC6 Bridge" value="1"/>
+    <ctl name="ABOX NSRC6" value="SIFS0"/>
+  </path>
+  <path name="route-sifs5-to-uaif1">
+    <ctl name="ABOX UAIF1 SPK" value="SIFS5"/>
+  </path>
+  <path name="route-sifs5-to-udma">
+    <ctl name="ABOX UDMA SIFM0" value="SIFS5"/>
+  </path>
   <path name="route-sifs5-to-nsrc7">
     <ctl name="ABOX NSRC7" value="SIFS5"/>
+  </path>
+  <path name="route-sifs5-to-nsrc10">
+    <ctl name="ABOX NSRC10" value="SIFS5"/>
   </path>
   <!-- RDMA to SIFS routing paths -->
   <path name="route-rdma4-to-sifs0">
@@ -2948,6 +2448,9 @@
   </path>
   <path name="route-uaif1-to-nsrc0">
     <ctl name="ABOX NSRC0" value="UAIF1"/>
+  </path>
+  <path name="route-uaif1-to-nsrc4">
+    <ctl name="ABOX NSRC4" value="UAIF1"/>
   </path>
   <path name="route-uaif2-to-nsrc2">
     <ctl name="ABOX NSRC2" value="UAIF2"/>
@@ -3024,6 +2527,12 @@
   <path name="route-nsrc7-to-wdma7">
     <ctl name="ABOX SIFM7" value="WDMA"/>
   </path>
+  <path name="route-nsrc9-to-wdma9">
+    <ctl name="ABOX SIFM9" value="WDMA"/>
+  </path>
+  <path name="route-nsrc10-to-wdma10">
+    <ctl name="ABOX SIFM10" value="WDMA"/>
+  </path>
   <!-- CP Call Rx routed to Virtual PCM output4 component -->
   <path name="set-rdma11-for-cpcall">
     <ctl name="ABOX RDMA11 Width" value="16"/>
@@ -3070,6 +2579,39 @@
   <path name="set-uaif2-spk-start-fifo-diff">
     <ctl name="ABOX UAIF2 Start FIFO Diff Spk" value="7"/>
   </path>
+  <!-- Set wdma3/rdma4 16bit 2channel 5ms periodsize for A2DP -->
+  <path name="set-wdma9-wdma4-48khz-32bit-2ch-pdsz10-config">
+    <!-- wdma3 channels are set 2ch for btsco -->
+    <ctl name="ABOX WDMA9 Width" value="32"/>
+    <ctl name="ABOX WDMA9 Channel" value="2"/>
+    <ctl name="ABOX WDMA9 Rate" value="48000"/>
+    <ctl name="ABOX WDMA9 Period" value="480"/>
+    <ctl name="ABOX WDMA4 Width" value="32"/>
+    <ctl name="ABOX WDMA4 Channel" value="2"/>
+    <ctl name="ABOX WDMA4 Rate" value="48000"/>
+    <ctl name="ABOX WDMA4 Period" value="480"/>
+  </path>
+  <path name="set-wdma2-wdma4-rdma7-48khz-32bit-2ch-pdsz10-config">
+    <!-- wdma3 channels are set 2ch for btsco -->
+    <ctl name="ABOX WDMA2 Width" value="32"/>
+    <ctl name="ABOX WDMA2 Channel" value="2"/>
+    <ctl name="ABOX WDMA2 Rate" value="48000"/>
+    <ctl name="ABOX WDMA2 Period" value="480"/>
+    <ctl name="ABOX RDMA7 Width" value="32"/>
+    <ctl name="ABOX RDMA7 Channel" value="2"/>
+    <ctl name="ABOX RDMA7 Rate" value="48000"/>
+    <ctl name="ABOX RDMA7 Period" value="480"/>
+    <ctl name="ABOX WDMA4 Width" value="32"/>
+    <ctl name="ABOX WDMA4 Channel" value="2"/>
+    <ctl name="ABOX WDMA4 Rate" value="48000"/>
+    <ctl name="ABOX WDMA4 Period" value="480"/>
+  </path>
+  <path name="set-rdma7-48khz-32bit-2ch-pdsz10-config">
+    <ctl name="ABOX RDMA7 Width" value="32"/>
+    <ctl name="ABOX RDMA7 Channel" value="2"/>
+    <ctl name="ABOX RDMA7 Rate" value="48000"/>
+    <ctl name="ABOX RDMA7 Period" value="480"/>
+  </path>
   <!-- Set wdma3 24bit rdma4 16bit, 2channel 5ms periodsize for A2DP -->
   <path name="set-wdma3-rdma4-24bit-2ch-pdsz5-config">
     <ctl name="ABOX WDMA3 Width" value="24"/>
@@ -3081,12 +2623,35 @@
     <ctl name="ABOX RDMA4 Rate" value="48000"/>
     <ctl name="ABOX RDMA4 Period" value="240"/>
   </path>
+  <!-- Set rdma4 16bit, 2channel 7.5ms periodsize for RVP ENC -->
+  <path name="set-rdma4-16bit-2ch-pdsz7p5-config">
+    <ctl name="ABOX RDMA4 Width" value="16"/>
+    <ctl name="ABOX RDMA4 Channel" value="2"/>
+    <ctl name="ABOX RDMA4 Rate" value="48000"/>
+    <ctl name="ABOX RDMA4 Period" value="360"/>
+  </path>
+  <path name="set-rdma4-16bit-2ch-pdsz10-config">
+    <ctl name="ABOX RDMA4 Width" value="16"/>
+    <ctl name="ABOX RDMA4 Channel" value="2"/>
+    <ctl name="ABOX RDMA4 Rate" value="48000"/>
+    <ctl name="ABOX RDMA4 Period" value="480"/>
+  </path>
   <!-- Set wdma3 48khz 16bit rdma4 48khz 16bit, 2channel 10ms periodsize for BLE MEDIA -->
   <path name="set-wdma3-rdma4-16bit-2ch-pdsz10-config">
     <ctl name="ABOX WDMA3 Width" value="16"/>
     <ctl name="ABOX WDMA3 Channel" value="2"/>
     <ctl name="ABOX WDMA3 Rate" value="48000"/>
     <ctl name="ABOX WDMA3 Period" value="480"/>
+    <ctl name="ABOX RDMA4 Width" value="16"/>
+    <ctl name="ABOX RDMA4 Channel" value="2"/>
+    <ctl name="ABOX RDMA4 Rate" value="48000"/>
+    <ctl name="ABOX RDMA4 Period" value="480"/>
+  </path>
+  <path name="set-wdma10-rdma4-16bit-2ch-pdsz10-config">
+    <ctl name="ABOX WDMA10 Width" value="16"/>
+    <ctl name="ABOX WDMA10 Channel" value="2"/>
+    <ctl name="ABOX WDMA10 Rate" value="48000"/>
+    <ctl name="ABOX WDMA10 Period" value="480"/>
     <ctl name="ABOX RDMA4 Width" value="16"/>
     <ctl name="ABOX RDMA4 Channel" value="2"/>
     <ctl name="ABOX RDMA4 Rate" value="48000"/>
@@ -3103,6 +2668,36 @@
     <ctl name="ABOX RDMA4 Rate" value="48000"/>
     <ctl name="ABOX RDMA4 Period" value="480"/>
   </path>
+  <path name="set-32khz-wdma3-48khz-rdma4-16bit-2ch-pdsz10-config">
+    <ctl name="ABOX WDMA3 Width" value="16"/>
+    <ctl name="ABOX WDMA3 Channel" value="2"/>
+    <ctl name="ABOX WDMA3 Rate" value="32000"/>
+    <ctl name="ABOX WDMA3 Period" value="320"/>
+    <ctl name="ABOX RDMA4 Width" value="16"/>
+    <ctl name="ABOX RDMA4 Channel" value="2"/>
+    <ctl name="ABOX RDMA4 Rate" value="48000"/>
+    <ctl name="ABOX RDMA4 Period" value="480"/>
+  </path>
+  <path name="set-wdma3-48k-16bit-2ch-pdsz10-config">
+    <ctl name="ABOX WDMA3 Width" value="16"/>
+    <ctl name="ABOX WDMA3 Channel" value="2"/>
+    <ctl name="ABOX WDMA3 Rate" value="48000"/>
+    <ctl name="ABOX WDMA3 Period" value="480"/>
+  </path>
+  <!-- period size 7.5ms -->
+  <path name="set-wdma3-16k-16bit-2ch-pdsz7p5-config">
+    <ctl name="ABOX WDMA3 Width" value="16"/>
+    <ctl name="ABOX WDMA3 Channel" value="2"/>
+    <ctl name="ABOX WDMA3 Rate" value="16000"/>
+    <ctl name="ABOX WDMA3 Period" value="120"/>
+  </path>
+  <!-- period size 7.5ms -->
+  <path name="set-wdma3-32k-24bit-2ch-pdsz7p5-config">
+    <ctl name="ABOX WDMA3 Width" value="24"/>
+    <ctl name="ABOX WDMA3 Channel" value="2"/>
+    <ctl name="ABOX WDMA3 Rate" value="32000"/>
+    <ctl name="ABOX WDMA3 Period" value="240"/>
+  </path>
   <!-- seriallif 24bit with 2ms wdma1 periodsize -->
   <path name="set-seriallif-wdma1-24bit-pdsz2-config">
     <!-- wdma1 channels are set 8ch for serial LIF -->
@@ -3110,6 +2705,17 @@
     <ctl name="ABOX WDMA1 Channel" value="4"/>
     <ctl name="ABOX WDMA1 Rate" value="48000"/>
     <ctl name="ABOX WDMA1 Period" value="96"/>
+    <ctl name="ABOX UAIF6 Width" value="24"/>
+    <ctl name="ABOX UAIF6 Channel" value="4"/>
+    <ctl name="ABOX UAIF6 Rate" value="48000"/>
+  </path>
+  <!-- seriallif 24bit with 10ms wdma1 periodsize -->
+  <path name="set-seriallif-wdma1-24bit-pdsz10-config">
+    <!-- wdma1 channels are set 8ch for serial LIF -->
+    <ctl name="ABOX WDMA1 Width" value="24"/>
+    <ctl name="ABOX WDMA1 Channel" value="4"/>
+    <ctl name="ABOX WDMA1 Rate" value="48000"/>
+    <ctl name="ABOX WDMA1 Period" value="480"/>
     <ctl name="ABOX UAIF6 Width" value="24"/>
     <ctl name="ABOX UAIF6 Channel" value="4"/>
     <ctl name="ABOX UAIF6 Rate" value="48000"/>
@@ -3209,24 +2815,24 @@
     <ctl name="ABOX UAIF6 Rate" value="48000"/>
   </path>
   <!-- seriallif 16bit with 2ms wdma6 periodsize -->
-  <path name="set-seriallif-wdma6-32k-4ch-16bit-pdsz2-config">
+  <path name="set-seriallif-wdma6-32k-2ch-16bit-pdsz2-config">
     <!-- wdma6 channels are set 4ch for serial LIF -->
     <ctl name="ABOX WDMA6 Width" value="16"/>
-    <ctl name="ABOX WDMA6 Channel" value="4"/>
+    <ctl name="ABOX WDMA6 Channel" value="2"/>
     <ctl name="ABOX WDMA6 Rate" value="32000"/>
     <ctl name="ABOX WDMA6 Period" value="64"/>
     <ctl name="ABOX UAIF6 Width" value="16"/>
-    <ctl name="ABOX UAIF6 Channel" value="4"/>
+    <ctl name="ABOX UAIF6 Channel" value="2"/>
     <ctl name="ABOX UAIF6 Rate" value="48000"/>
   </path>
-  <path name="set-seriallif-wdma6-48k-4ch-16bit-pdsz2-config">
+  <path name="set-seriallif-wdma6-48k-2ch-16bit-pdsz2-config">
     <!-- wdma6 channels are set 4ch for serial LIF -->
     <ctl name="ABOX WDMA6 Width" value="16"/>
-    <ctl name="ABOX WDMA6 Channel" value="4"/>
+    <ctl name="ABOX WDMA6 Channel" value="2"/>
     <ctl name="ABOX WDMA6 Rate" value="48000"/>
     <ctl name="ABOX WDMA6 Period" value="96"/>
     <ctl name="ABOX UAIF6 Width" value="16"/>
-    <ctl name="ABOX UAIF6 Channel" value="4"/>
+    <ctl name="ABOX UAIF6 Channel" value="2"/>
     <ctl name="ABOX UAIF6 Rate" value="48000"/>
   </path>
   <!-- Call seriallif 16bit with 20ms wdma2 periodsize -->
@@ -3289,12 +2895,18 @@
     <ctl name="ABOX WDMA1 Rate" value="48000"/>
     <ctl name="ABOX WDMA1 Period" value="96"/>
   </path>
-  <path name="set-wdma7-16bit-2ch-pdsz2-config">
+  <path name="set-wdma7-48k-16bit-2ch-pdsz2-config">
     <!-- wdma7 channels are set 2ch for btsco -->
     <ctl name="ABOX WDMA7 Width" value="16"/>
     <ctl name="ABOX WDMA7 Channel" value="2"/>
     <ctl name="ABOX WDMA7 Rate" value="48000"/>
     <ctl name="ABOX WDMA7 Period" value="96"/>
+  </path>
+  <path name="set-wdma7-48k-16bit-2ch-pdsz7p5-config">
+    <ctl name="ABOX WDMA7 Width" value="16"/>
+    <ctl name="ABOX WDMA7 Channel" value="2"/>
+    <ctl name="ABOX WDMA7 Rate" value="48000"/>
+    <ctl name="ABOX WDMA7 Period" value="360"/>
   </path>
   <path name="set-sifs3-stereochannel-selection">
     <ctl name="ABOX SIFS3 CH0 Switch" value="1"/>
@@ -3323,6 +2935,13 @@
     <ctl name="ABOX WDMA1 Rate" value="48000"/>
     <ctl name="ABOX WDMA1 Period" value="480"/>
   </path>
+  <!-- Set wdma1 16bit 2channel 48k 7.5ms periodsize for RVP DEC -->
+  <path name="set-wdma1-48k-16bit-2ch-pdsz7p5-config">
+    <ctl name="ABOX WDMA1 Width" value="16"/>
+    <ctl name="ABOX WDMA1 Channel" value="2"/>
+    <ctl name="ABOX WDMA1 Rate" value="48000"/>
+    <ctl name="ABOX WDMA1 Period" value="360"/>
+  </path>
   <!-- Set wdma6 16bit 2channel 48k 10ms periodsize for BLE DEC -->
   <path name="set-wdma6-48k-16bit-2ch-pdsz10-config">
     <ctl name="ABOX WDMA6 Width" value="16"/>
@@ -3330,19 +2949,26 @@
     <ctl name="ABOX WDMA6 Rate" value="48000"/>
     <ctl name="ABOX WDMA6 Period" value="480"/>
   </path>
+  <!-- Set wdma6 16bit 2channel 48k 7.5ms periodsize for RVP DEC -->
+  <path name="set-wdma6-48k-16bit-2ch-pdsz7p5-config">
+    <ctl name="ABOX WDMA6 Width" value="16"/>
+    <ctl name="ABOX WDMA6 Channel" value="2"/>
+    <ctl name="ABOX WDMA6 Rate" value="48000"/>
+    <ctl name="ABOX WDMA6 Period" value="360"/>
+  </path>
   <!-- Call SPKRCV refdata with 32KHz 2ms wdma0 periodsize -->
-  <path name="set-call-spkrcv-refdata-wdma0-32k-4ch-16bit-pdsz2-config">
+  <path name="set-call-spkrcv-refdata-wdma0-32k-2ch-16bit-pdsz2-config">
     <!-- wdma0 channels are set 4ch for SPK AMP refdata -->
     <ctl name="ABOX WDMA0 Width" value="16"/>
-    <ctl name="ABOX WDMA0 Channel" value="4"/>
+    <ctl name="ABOX WDMA0 Channel" value="2"/>
     <ctl name="ABOX WDMA0 Rate" value="32000"/>
     <ctl name="ABOX WDMA0 Period" value="64"/>
   </path>
   <!-- Call SPKRCV refdata with 48KHz 2ms wdma0 periodsize -->
-  <path name="set-call-spkrcv-refdata-wdma0-48k-4ch-16bit-pdsz2-config">
+  <path name="set-call-spkrcv-refdata-wdma0-48k-2ch-16bit-pdsz2-config">
     <!-- wdma0 channels are set 4ch for SPK AMP refdata -->
     <ctl name="ABOX WDMA0 Width" value="16"/>
-    <ctl name="ABOX WDMA0 Channel" value="4"/>
+    <ctl name="ABOX WDMA0 Channel" value="2"/>
     <ctl name="ABOX WDMA0 Rate" value="48000"/>
     <ctl name="ABOX WDMA0 Period" value="96"/>
   </path>
@@ -3419,18 +3045,22 @@
     <path name="set-seriallif-wdma1-24bit-pdsz2-config"/>
     <path name="route-seriallif-uaif6-to-wdma1"/>
   </path>
+  <path name="route-seriallif-24bit-to-wdma1-pdsz10">
+    <path name="set-seriallif-wdma1-24bit-pdsz10-config"/>
+    <path name="route-seriallif-uaif6-to-wdma1"/>
+  </path>
   <path name="route-seriallif-16bit-to-wdma1">
     <path name="set-seriallif-wdma1-48k-4ch-16bit-pdsz2-config"/>
     <path name="route-seriallif-uaif6-to-wdma1"/>
   </path>
   <path name="route-seriallif-call-32k-wdma6-48k-wdma1">
-    <path name="set-seriallif-wdma6-32k-4ch-16bit-pdsz2-config"/>
+    <path name="set-seriallif-wdma6-32k-2ch-16bit-pdsz2-config"/>
     <path name="set-wdma1-48k-16bit-4ch-pdsz2-config"/>
     <path name="route-seriallif-uaif6-to-wdma6"/>
     <path name="route-seriallif-uaif6-to-wdma1-bridge"/>
   </path>
   <path name="route-seriallif-cpcall-48k-wdma6-48k-wdma1">
-    <path name="set-seriallif-wdma6-48k-4ch-16bit-pdsz2-config"/>
+    <path name="set-seriallif-wdma6-48k-2ch-16bit-pdsz2-config"/>
     <path name="set-wdma1-48k-16bit-4ch-pdsz2-config"/>
     <path name="route-seriallif-uaif6-to-wdma6"/>
     <path name="route-seriallif-uaif6-to-wdma1-bridge"/>
@@ -3452,8 +3082,8 @@
     <path name="route-nsrc6-to-wdma6"/>
   </path>
   <path name="route-spkrcv-apcall-48k-refdata-wdma0">
-    <path name="set-call-spkrcv-refdata-wdma0-48k-4ch-16bit-pdsz2-config"/>
-    <path name="route-uaif1-to-nsrc0"/>
+    <path name="set-call-spkrcv-refdata-wdma0-48k-2ch-16bit-pdsz2-config"/>
+    <path name="route-sifs1-to-nsrc0-bridge"/>
     <path name="route-nsrc0-to-wdma0"/>
   </path>
   <path name="route-sifs0-apcall-48k-refdata-wdma0">
@@ -3462,8 +3092,8 @@
     <path name="route-nsrc0-to-wdma0"/>
   </path>
   <path name="route-spkrcv-cpcall-48k-refdata-wdma0">
-    <path name="set-call-spkrcv-refdata-wdma0-48k-4ch-16bit-pdsz2-config"/>
-    <path name="route-uaif1-to-nsrc0"/>
+    <path name="set-call-spkrcv-refdata-wdma0-48k-2ch-16bit-pdsz2-config"/>
+    <path name="route-sifs1-to-nsrc0-bridge"/>
     <path name="route-nsrc0-to-wdma0"/>
   </path>
   <path name="route-sifs0-cpcall-48k-refdata-wdma0">
@@ -3472,8 +3102,8 @@
     <path name="route-nsrc0-to-wdma0"/>
   </path>
   <path name="route-spkrcv-call-32k-refdata-wdma0">
-    <path name="set-call-spkrcv-refdata-wdma0-32k-4ch-16bit-pdsz2-config"/>
-    <path name="route-uaif1-to-nsrc0"/>
+    <path name="set-call-spkrcv-refdata-wdma0-32k-2ch-16bit-pdsz2-config"/>
+    <path name="route-sifs1-to-nsrc0-bridge"/>
     <path name="route-nsrc0-to-wdma0"/>
   </path>
   <path name="route-sifs0-call-32k-refdata-wdma0">
@@ -3499,6 +3129,16 @@
     <path name="route-seriallif-call-32k-wdma6-48k-wdma1"/>
     <path name="set-wdma6-asrc-os-cp"/>
     <path name="route-spkrcv-call-32k-refdata-wdma0"/>
+    <path name="set-wdma0-asrc-os-cp"/>
+    <path name="route-teletx-rdma8-sifs5-32k-wdma7"/>
+    <ctl name="ABOX VDSP4" value="wdma1-tdmdemux0-normal-capture"/>
+    <ctl name="ABOX VDSP6" value="cpcall-txse-callrec"/>
+    <ctl name="ABOX OEM NXP Mode" value="1"/>
+  </path>
+  <path name="route-seriallif-cpcall-handset-tx">
+    <path name="route-seriallif-call-32k-wdma6-48k-wdma1"/>
+    <path name="set-wdma6-asrc-os-cp"/>
+    <path name="route-sifs0-call-32k-refdata-wdma0"/>
     <path name="set-wdma0-asrc-os-cp"/>
     <path name="route-teletx-rdma8-sifs5-32k-wdma7"/>
     <ctl name="ABOX VDSP4" value="wdma1-tdmdemux0-normal-capture"/>
@@ -3552,7 +3192,17 @@
   <path name="route-ble-cpcall-tx">
     <path name="set-wdma6-48k-16bit-2ch-pdsz10-config"/>
     <path name="route-sifs0-call-32k-refdata-wdma0"/>
+    <path name="route-teletx-rdma8-sifs5-32k-wdma7"/>
     <ctl name="ABOX VDSP4" value="wdma6-ble-capture"/>
+    <ctl name="ABOX VDSP6" value="cpcall-txse-callrec"/>
+    <ctl name="ABOX OEM NXP Mode" value="1"/>
+    <path name="route-uaif2-to-wdma6"/>
+  </path>
+  <path name="route-rvp-cpcall-tx">
+    <path name="set-wdma6-48k-16bit-2ch-pdsz7p5-config"/>
+    <path name="route-sifs0-call-32k-refdata-wdma0"/>
+    <path name="route-teletx-rdma8-sifs5-32k-wdma7"/>
+    <ctl name="ABOX VDSP4" value="wdma6-rvp-capture"/>
     <ctl name="ABOX VDSP6" value="cpcall-txse-callrec"/>
     <ctl name="ABOX OEM NXP Mode" value="1"/>
     <path name="route-uaif2-to-wdma6"/>
@@ -3619,9 +3269,24 @@
     <ctl name="ABOX OEM NXP Mode" value="1"/>
     <path name="route-uaif2-to-wdma6"/>
   </path>
+  <path name="route-rvp-fb-cpcall-tx">
+    <path name="set-wdma6-48k-16bit-2ch-pdsz7p5-config"/>
+    <path name="route-sifs0-cpcall-48k-refdata-wdma0"/>
+    <ctl name="ABOX VDSP4" value="wdma6-rvp-capture"/>
+    <ctl name="ABOX VDSP6" value="cpcall-txse-callrec"/>
+    <ctl name="ABOX OEM NXP Mode" value="1"/>
+    <path name="route-uaif2-to-wdma6"/>
+  </path>
   <path name="route-seriallif-apcall-tx">
     <path name="route-seriallif-cpcall-48k-wdma6-48k-wdma1"/>
     <path name="route-spkrcv-apcall-48k-refdata-wdma0"/>
+    <ctl name="ABOX VDSP4" value="wdma1-tdmdemux0-apcall-capture"/>
+    <ctl name="ABOX VDSP6" value="apcall-seriallif-multimic-txse-callrec"/>
+    <ctl name="ABOX OEM NXP Mode" value="1"/>
+  </path>
+  <path name="route-seriallif-apcall-handset-tx">
+    <path name="route-seriallif-cpcall-48k-wdma6-48k-wdma1"/>
+    <path name="route-sifs0-apcall-48k-refdata-wdma0"/>
     <ctl name="ABOX VDSP4" value="wdma1-tdmdemux0-apcall-capture"/>
     <ctl name="ABOX VDSP6" value="apcall-seriallif-multimic-txse-callrec"/>
     <ctl name="ABOX OEM NXP Mode" value="1"/>
@@ -3662,15 +3327,31 @@
     <ctl name="ABOX OEM NXP Mode" value="1"/>
     <path name="route-uaif2-to-wdma6"/>
   </path>
+  <path name="route-rvp-apcall-tx">
+    <path name="set-wdma6-48k-16bit-2ch-pdsz7p5-config"/>
+    <path name="route-sifs0-call-32k-refdata-wdma0"/>
+    <ctl name="ABOX VDSP4" value="wdma6-rvp-apcall-capture"/>
+    <ctl name="ABOX VDSP6" value="rvp-apcall-txse-callrec"/>
+    <ctl name="ABOX OEM NXP Mode" value="1"/>
+    <path name="route-uaif2-to-wdma6"/>
+  </path>
   <path name="route-cpcall-rxse-callrec">
     <path name="set-rdma11-for-cpcall"/>
     <ctl name="ABOX VDSP0" value="cpcall-rxse-callrec"/>
-    <ctl name="ABOX VDSP3" value="rdma2-vpcmout"/>
+  </path>
+  <path name="route-cpcall-sbll-rxse-callrec">
+    <path name="set-rdma11-for-cpcall"/>
+    <ctl name="ABOX VDSP0" value="cpcall-rxse-callrec"/>
+    <ctl name="ABOX VDSP3" value="rdma2-sbll-vpcmout"/>
   </path>
   <path name="route-fb-cpcall-rxse-callrec">
     <path name="set-fb-rdma11-for-cpcall"/>
     <ctl name="ABOX VDSP0" value="cpcall-rxse-callrec"/>
-    <ctl name="ABOX VDSP3" value="rdma2-vpcmout"/>
+  </path>
+  <path name="route-fb-cpcall-sbll-rxse-callrec">
+    <path name="set-fb-rdma11-for-cpcall"/>
+    <ctl name="ABOX VDSP0" value="cpcall-rxse-callrec"/>
+    <ctl name="ABOX VDSP3" value="rdma2-sbll-vpcmout"/>
   </path>
   <path name="route-seriallif-bargein-tx">
     <path name="route-seriallif-call-32k-wdma6-48k-wdma1"/>
@@ -3699,75 +3380,24 @@
   </path>
   <!-- Common CODEC configurations -->
   <path name="dev-handset">
-    <ctl name="Left ASPTX1 Slot Position" value="0"/>
-    <ctl name="Left ASPTX2 Slot Position" value="2"/>
-    <ctl name="Left ASPTX3 Slot Position" value="4"/>
-    <ctl name="Left ASPTX4 Slot Position" value="6"/>
-    <ctl name="Left ASP TX1 Source" value="ASPRX1"/>
-    <ctl name="Left ASP TX2 Source" value="VMON"/>
-    <ctl name="Left ASP TX3 Source" value="Zero"/>
-    <ctl name="Left ASP TX4 Source" value="Zero"/>
-    <ctl name="Left PCM Source" value="ASP"/>
-    <ctl name="Left Boost Enable" value="Enabled"/>
-    <ctl name="Left AMP Enable Switch" value="1"/>
-    <ctl name="RECEIVER Switch" value="1"/>
+    <ctl name="SPK Profile" value="handset"/>
+    <ctl name="SPK Active" id="0" value="1"/>
+    <ctl name="SPK Active" id="1" value="0"/>
   </path>
   <!-- dev-speaker-{position} -->
   <path name="dev-speaker-bottom">
-    <ctl name="Right ASPTX1 Slot Position" value="0"/>
-    <ctl name="Right ASPTX2 Slot Position" value="2"/>
-    <ctl name="Right ASPTX3 Slot Position" value="4"/>
-    <ctl name="Right ASPTX4 Slot Position" value="6"/>
-    <ctl name="Right ASP TX1 Source" value="DSPTX1"/>
-    <ctl name="Right ASP TX2 Source" value="ASPRX1"/>
-    <ctl name="Right ASP TX3 Source" value="Zero"/>
-    <ctl name="Right ASP TX4 Source" value="Zero"/>
-    <ctl name="Right PCM Source" value="DSP"/>
-    <ctl name="Right Boost Enable" value="Enabled"/>
-    <ctl name="Right AMP Enable Switch" value="1"/>
-    <ctl name="SPEAKER Switch" value="1"/>
+    <ctl name="SPK Active" id="0" value="0"/>
+    <ctl name="SPK Active" id="1" value="1"/>
   </path>
   <!-- dev-speaker-{position} -->
   <path name="dev-speaker-top">
-    <ctl name="Left ASPTX1 Slot Position" value="0"/>
-    <ctl name="Left ASPTX2 Slot Position" value="2"/>
-    <ctl name="Left ASPTX3 Slot Position" value="4"/>
-    <ctl name="Left ASPTX4 Slot Position" value="6"/>
-    <ctl name="Left ASP TX1 Source" value="DSPTX1"/>
-    <ctl name="Left ASP TX2 Source" value="ASPRX1"/>
-    <ctl name="Left ASP TX3 Source" value="Zero"/>
-    <ctl name="Left ASP TX4 Source" value="Zero"/>
-    <ctl name="Left PCM Source" value="DSP"/>
-    <ctl name="Left Boost Enable" value="Enabled"/>
-    <ctl name="Left AMP Enable Switch" value="1"/>
-    <ctl name="RECEIVER Switch" value="1"/>
+    <ctl name="SPK Active" id="0" value="1"/>
+    <ctl name="SPK Active" id="1" value="0"/>
   </path>
   <!-- dev-{combination}-speaker -->
   <path name="dev-dual-speaker">
-    <ctl name="Left ASPTX1 Slot Position" value="0"/>
-    <ctl name="Left ASPTX2 Slot Position" value="2"/>
-    <ctl name="Left ASPTX3 Slot Position" value="4"/>
-    <ctl name="Left ASPTX4 Slot Position" value="6"/>
-    <ctl name="Left ASP TX1 Source" value="DSPTX1"/>
-    <ctl name="Left ASP TX2 Source" value="ASPRX1"/>
-    <ctl name="Left ASP TX3 Source" value="Zero"/>
-    <ctl name="Left ASP TX4 Source" value="Zero"/>
-    <ctl name="Left PCM Source" value="DSP"/>
-    <ctl name="Left Boost Enable" value="Enabled"/>
-    <ctl name="Left AMP Enable Switch" value="1"/>
-    <ctl name="Right ASPTX1 Slot Position" value="1"/>
-    <ctl name="Right ASPTX2 Slot Position" value="3"/>
-    <ctl name="Right ASPTX3 Slot Position" value="5"/>
-    <ctl name="Right ASPTX4 Slot Position" value="7"/>
-    <ctl name="Right ASP TX1 Source" value="DSPTX1"/>
-    <ctl name="Right ASP TX2 Source" value="ASPRX1"/>
-    <ctl name="Right ASP TX3 Source" value="Zero"/>
-    <ctl name="Right ASP TX4 Source" value="Zero"/>
-    <ctl name="Right PCM Source" value="DSP"/>
-    <ctl name="Right Boost Enable" value="Enabled"/>
-    <ctl name="Right AMP Enable Switch" value="1"/>
-    <ctl name="RECEIVER Switch" value="1"/>
-    <ctl name="SPEAKER Switch" value="1"/>
+    <ctl name="SPK Active" id="0" value="1"/>
+    <ctl name="SPK Active" id="1" value="1"/>
   </path>
   <path name="dev-fm_radio-input">
     </path>
@@ -3812,11 +3442,9 @@
     <!-- DMIC controls -->
     <ctl name="DMIC1 Switch" value="1"/>
     <ctl name="DMIC2 Switch" value="1"/>
-    <ctl name="DMIC3 Switch" value="1"/>
     <!-- VTS DMIC Control -->
     <ctl name="VTS DMIC EN0" value="enable"/>
     <ctl name="VTS DMIC EN1" value="enable"/>
-    <ctl name="VTS DMIC EN2" value="enable"/>
   </path>
   <path name="dev-multi-bypass-mic">
     <!-- DMIC controls -->
@@ -3827,9 +3455,6 @@
     <ctl name="VTS DMIC EN0" value="enable"/>
     <ctl name="VTS DMIC EN1" value="enable"/>
     <ctl name="VTS DMIC EN2" value="enable"/>
-  </path>
-  <path name="dev-haptic">
-    <ctl name="Haptics Source" value="PCM"/>
   </path>
   <!-- BT SCO Sampling Rate Settings -->
   <path name="set-bt-sco-rx-rate-nb">
@@ -3869,40 +3494,49 @@
     <ctl name="ABOX SIFS0 Width" value="24"/>
     <ctl name="ABOX SIFS0 Channel" value="2"/>
   </path>
+  <path name="set-bt-encoded-playback">
+    <ctl name="ABOX UAIF2 Rate" value="48000"/>
+    <ctl name="ABOX SIFS0 Rate" value="48000"/>
+    <ctl name="ABOX SIFS0 Width" value="24"/>
+    <ctl name="ABOX SIFS0 Channel" value="2"/>
+  </path>
+  <path name="set-bt-encoded-capture">
+    <ctl name="ABOX UAIF2 Rate" value="48000"/>
+  </path>
+  <path name="set-bt-handshake">
+    <path name="route-rdma4-to-sifs2"/>
+    <path name="route-sifs2-to-uaif2"/>
+    <ctl name="ABOX VDSP7" value="bt-handshake"/>
+  </path>
+  <path name="set-rvp-handshake">
+    <path name="set-rdma4-16bit-2ch-pdsz7p5-config"/>
+    <path name="set-bt-handshake"/>
+  </path>
+  <path name="set-ble-handshake">
+    <path name="set-rdma4-16bit-2ch-pdsz10-config"/>
+    <path name="set-bt-handshake"/>
+  </path>
   <!-- Left Amp control -->
   <path name="upper-spk-amp-mute">
-    <ctl name="Left AMP Mute" value="Muted"/>
+    <ctl name="SPK Mute" id="0" value="1"/>
+    <ctl name="SPK Mute" id="1" value="0"/>
   </path>
   <path name="upper-spk-amp-unmute">
-    <ctl name="Left AMP Mute" value="Unmuted"/>
+    <ctl name="SPK Mute" id="0" value="0"/>
+    <ctl name="SPK Mute" id="1" value="0"/>
   </path>
   <!-- Amp mute control -->
   <path name="spk-amp-mute">
-    <ctl name="Left AMP Mute" value="Muted"/>
-    <ctl name="Right AMP Mute" value="Muted"/>
+    <ctl name="SPK Mute" id="0" value="1"/>
+    <ctl name="SPK Mute" id="1" value="1"/>
   </path>
   <path name="spk-amp-unmute">
-    <ctl name="Left AMP Mute" value="Unmuted"/>
-    <ctl name="Right AMP Mute" value="Unmuted"/>
+    <ctl name="SPK Mute" id="0" value="0"/>
+    <ctl name="SPK Mute" id="1" value="0"/>
   </path>
   <!-- Amp & codec mute control -->
   <path name="output-mute">
-    <ctl name="Left Digital PCM Volume" value="0"/>
-    <ctl name="Right Digital PCM Volume" value="0"/>
-  </path>
-  <!-- Audio Coupled Haptic(ACH) path Settings -->
-  <path name="set-ach-haptic-playback">
-    <ctl name="ABOX UAIF0 Width" value="16"/>
-    <ctl name="ABOX UAIF0 Channel" value="2"/>
-    <ctl name="ABOX UAIF0 Rate" value="48000"/>
-    <ctl name="ABOX SIFS6 Width" value="16"/>
-    <ctl name="ABOX SIFS6 Channel" value="2"/>
-    <ctl name="ABOX SIFS6 Rate" value="48000"/>
-    <ctl name="ABOX UAIF0 SPK" value="SIFS6"/>
-    <ctl name="ABOX SPUS OUT5" value="SIFS6"/>
-    <ctl name="ABOX SIFS6" value="SPUS OUT5"/>
-    <ctl name="ABOX SPUS OUT8" value="SIFS0"/>
-  </path>
+    </path>
   <!-- Output mixer settings -->
   <!-- Playback paths -->
   <!-- Playback single output paths -->
@@ -3933,19 +3567,25 @@
   <path name="set-callref-wdma-mono-channel">
     <ctl name="ABOX WDMA0 Channel" value="1"/>
   </path>
-  <path name="route-normal-spkrcv-playback">
+  <path name="route-normal-rcv-playback">
     <ctl name="ABOX SIFS0 Width" value="32"/>
-    <ctl name="ABOX SIFS0 Channel" value="4"/>
+    <ctl name="ABOX SIFS0 Channel" value="2"/>
     <path name="route-sifs0-to-uaif1"/>
     <path name="route-rdmas-to-sifs0"/>
-    <ctl name="ABOX VDSP3" value="rdma2-vpcmout"/>
   </path>
   <path name="route-normal-spk-playback">
+    <path name="set-wdma9-wdma4-48khz-32bit-2ch-pdsz10-config"/>
+    <path name="set-rdma7-48khz-32bit-2ch-pdsz10-config"/>
     <ctl name="ABOX SIFS0 Width" value="32"/>
-    <ctl name="ABOX SIFS0 Channel" value="4"/>
-    <path name="route-sifs0-to-uaif1"/>
+    <ctl name="ABOX SIFS0 Channel" value="2"/>
+    <path name="route-sifs0-to-nsrc9"/>
+    <path name="route-nsrc9-to-wdma9"/>
+    <path name="route-rdma7-to-sifs1"/>
+    <path name="route-sifs1-to-uaif1"/>
+    <path name="route-uaif1-to-nsrc4"/>
+    <path name="route-nsrc4-to-wdma4"/>
     <path name="route-rdmas-to-sifs0"/>
-    <ctl name="ABOX VDSP3" value="rdma2-sbll-vpcmout"/>
+    <ctl name="ABOX VDSP1" value="speaker-ampprotection-playback"/>
   </path>
   <path name="route-bta2dp-playback">
     <path name="set-wdma3-rdma4-24bit-2ch-pdsz5-config"/>
@@ -3964,7 +3604,43 @@
     <path name="route-wdma3-to-fwdout"/>
   </path>
   <path name="route-call-ble-playback">
-    <path name="set-16khz-wdma3-48khz-rdma4-16bit-2ch-pdsz10-config"/>
+    <path name="set-32khz-wdma3-48khz-rdma4-16bit-2ch-pdsz10-config"/>
+    <path name="route-sifs0-to-nsrc3"/>
+    <path name="route-nsrc3-to-wdma3"/>
+    <path name="route-rdma4-to-sifs2"/>
+    <path name="route-sifs2-to-uaif2"/>
+    <path name="route-wdma3-to-fwdout"/>
+  </path>
+  <path name="route-rvp-playback">
+    <path name="set-wdma3-16k-16bit-2ch-pdsz7p5-config"/>
+    <path name="set-rdma4-16bit-2ch-pdsz7p5-config"/>
+    <path name="route-sifs0-to-nsrc3"/>
+    <path name="route-nsrc3-to-wdma3"/>
+    <path name="route-rdma4-to-sifs2"/>
+    <path name="route-sifs2-to-uaif2"/>
+    <path name="route-wdma3-to-fwdout"/>
+  </path>
+  <path name="route-call-rvp-playback">
+    <path name="set-wdma3-16k-16bit-2ch-pdsz7p5-config"/>
+    <path name="set-rdma4-16bit-2ch-pdsz7p5-config"/>
+    <path name="route-sifs0-to-nsrc3"/>
+    <path name="route-nsrc3-to-wdma3"/>
+    <path name="route-rdma4-to-sifs2"/>
+    <path name="route-sifs2-to-uaif2"/>
+    <path name="route-wdma3-to-fwdout"/>
+  </path>
+  <path name="route-rvp-ext-playback">
+    <path name="set-wdma3-32k-24bit-2ch-pdsz7p5-config"/>
+    <path name="set-rdma4-16bit-2ch-pdsz7p5-config"/>
+    <path name="route-sifs0-to-nsrc3"/>
+    <path name="route-nsrc3-to-wdma3"/>
+    <path name="route-rdma4-to-sifs2"/>
+    <path name="route-sifs2-to-uaif2"/>
+    <path name="route-wdma3-to-fwdout"/>
+  </path>
+  <path name="route-call-rvp-ext-playback">
+    <path name="set-wdma3-32k-24bit-2ch-pdsz7p5-config"/>
+    <path name="set-rdma4-16bit-2ch-pdsz7p5-config"/>
     <path name="route-sifs0-to-nsrc3"/>
     <path name="route-nsrc3-to-wdma3"/>
     <path name="route-rdma4-to-sifs2"/>
@@ -3984,40 +3660,57 @@
   </path>
   <path name="media-handset">
     <path name="dev-handset"/>
-    <path name="route-normal-spkrcv-playback"/>
+    <path name="route-normal-rcv-playback"/>
     <ctl name="ABOX VDSP0" value="bdmixer-normal"/>
   </path>
   <path name="media-speaker">
     <path name="dev-dual-speaker"/>
     <path name="route-normal-spk-playback"/>
     <ctl name="ABOX VDSP0" value="bdmixer-normal"/>
+    <ctl name="ABOX VDSP3" value="rdma2-sbll-vpcmout"/>
   </path>
   <path name="media-speaker-top">
     <path name="dev-speaker-top"/>
     <path name="route-normal-spk-playback"/>
     <ctl name="ABOX VDSP0" value="bdmixer-normal"/>
+    <ctl name="ABOX VDSP3" value="rdma2-sbll-vpcmout"/>
   </path>
   <path name="media-speaker-bottom">
     <path name="dev-speaker-bottom"/>
     <path name="route-normal-spk-playback"/>
     <ctl name="ABOX VDSP0" value="bdmixer-normal"/>
+    <ctl name="ABOX VDSP3" value="rdma2-sbll-vpcmout"/>
   </path>
   <path name="media-bt-sco-headphone">
     <path name="route-sifs0-to-uaif2"/>
     <path name="route-rdmas-to-sifs0"/>
     <ctl name="ABOX VDSP0" value="bdmixer-normal"/>
-    <ctl name="ABOX VDSP3" value="rdma2-vpcmout"/>
     <ctl name="ABOX Sound Type" value="BTVOICE"/>
   </path>
   <path name="media-bt-sco-headset">
     <path name="media-bt-sco-headphone"/>
+  </path>
+  <path name="media-rvp-bt-sco-headset">
+    <path name="route-rvp-playback"/>
+    <path name="route-rdmas-to-sifs0"/>
+    <ctl name="ABOX VDSP1" value="rvp-playback"/>
+    <ctl name="ABOX VDSP0" value="bdmixer-normal"/>
+    <ctl name="ABOX Sound Type" value="BTVOICE"/>
+    <ctl name="ABOX BTSCO RVP MODE" value="1"/>
+  </path>
+  <path name="media-rvp-ext-bt-sco-headset">
+    <path name="route-rvp-ext-playback"/>
+    <path name="route-rdmas-to-sifs0"/>
+    <ctl name="ABOX VDSP1" value="rvp-playback"/>
+    <ctl name="ABOX VDSP0" value="bdmixer-normal"/>
+    <ctl name="ABOX Sound Type" value="BTVOICE"/>
+    <ctl name="ABOX BTSCO RVP MODE" value="2"/>
   </path>
   <path name="media-bt-a2dp-headphone">
     <path name="route-bta2dp-playback"/>
     <path name="route-rdmas-to-sifs0"/>
     <ctl name="ABOX VDSP1" value="bta2dp-playback"/>
     <ctl name="ABOX VDSP0" value="bdmixer-normal"/>
-    <ctl name="ABOX VDSP3" value="rdma2-vpcmout"/>
     <ctl name="ABOX Sound Type" value="BTVOICE"/>
   </path>
   <path name="media-ble-headset">
@@ -4032,7 +3725,6 @@
     <path name="route-rdmas-to-sifs0"/>
     <ctl name="ABOX VDSP1" value="usb-playback"/>
     <ctl name="ABOX VDSP0" value="bdmixer-normal"/>
-    <ctl name="ABOX VDSP3" value="rdma2-vpcmout"/>
     <ctl name="ABOX Sound Type" value="USB"/>
   </path>
   <path name="media-usb-headset">
@@ -4043,47 +3735,90 @@
     <path name="route-rdmas-to-sifs0"/>
     <ctl name="ABOX VDSP1" value="asyncusb-playback"/>
     <ctl name="ABOX VDSP0" value="bdmixer-normal"/>
-    <ctl name="ABOX VDSP3" value="rdma2-vpcmout"/>
     <ctl name="ABOX Sound Type" value="USB"/>
   </path>
   <path name="media-async-usb-headset">
     <path name="media-async-usb-headphone"/>
   </path>
+  <path name="media-aux-digital">
+    </path>
   <!-- Playback dual output paths -->
   <path name="route-dualpath-spk-playback">
-    <ctl name="ABOX WDMA2 Width" value="16"/>
-    <ctl name="ABOX RDMA7 Channel" value="4"/>
-    <ctl name="ABOX RDMA7 Width" value="16"/>
+    <path name="set-wdma2-wdma4-rdma7-48khz-32bit-2ch-pdsz10-config"/>
     <path name="route-sifs0-to-nsrc2"/>
     <path name="route-nsrc2-to-wdma2"/>
     <path name="route-rdma7-to-sifs1"/>
     <path name="route-sifs1-to-uaif1"/>
+    <path name="route-uaif1-to-nsrc4"/>
+    <path name="route-nsrc4-to-wdma4"/>
   </path>
   <path name="route-dualpath-btsco-playback">
     <path name="route-rdma4-to-sifs2"/>
     <!-- keep routing sequence as uaif2 first then rdma4 during routing -->
     <!-- as while unrouting rdma4 closed first then hw sends mute data uaif3 and noise will not happen -->
     <path name="route-sifs2-to-uaif2"/>
+    <path name="route-sifs0-to-nsrc3"/>
+    <path name="route-nsrc3-to-wdma3"/>
   </path>
   <path name="media-speaker-headset">
     </path>
   <path name="media-speaker-bt-sco-headset">
     <path name="dev-dual-speaker"/>
+    <path name="set-nsrc2-bridge"/>
     <path name="route-dualpath-spk-playback"/>
     <path name="route-dualpath-btsco-playback"/>
     <path name="route-rdmas-to-sifs0"/>
     <ctl name="ABOX VDSP1" value="dualpath-speaker-btsco"/>
     <ctl name="ABOX VDSP0" value="bdmixer-normal"/>
-    <ctl name="ABOX VDSP3" value="rdma2-vpcmout"/>
   </path>
   <path name="media-speaker-bottom-bt-sco-headset">
     <path name="dev-speaker-bottom"/>
+    <path name="set-nsrc2-bridge"/>
     <path name="route-dualpath-spk-playback"/>
     <path name="route-dualpath-btsco-playback"/>
     <path name="route-rdmas-to-sifs0"/>
     <ctl name="ABOX VDSP1" value="dualpath-speaker-btsco"/>
     <ctl name="ABOX VDSP0" value="bdmixer-normal"/>
-    <ctl name="ABOX VDSP3" value="rdma2-vpcmout"/>
+  </path>
+  <path name="media-speaker-rvp-bt-sco-headset">
+    <path name="dev-dual-speaker"/>
+    <path name="route-rvp-playback"/>
+    <path name="set-nsrc2-bridge"/>
+    <path name="route-dualpath-spk-playback"/>
+    <path name="route-rdmas-to-sifs0"/>
+    <ctl name="ABOX VDSP1" value="dualpath-speaker-rvp-headset"/>
+    <ctl name="ABOX VDSP0" value="bdmixer-normal"/>
+    <ctl name="ABOX BTSCO RVP MODE" value="1"/>
+  </path>
+  <path name="media-speaker-bottom-rvp-bt-sco-headset">
+    <path name="dev-speaker-bottom"/>
+    <path name="route-rvp-playback"/>
+    <path name="set-nsrc2-bridge"/>
+    <path name="route-dualpath-spk-playback"/>
+    <path name="route-rdmas-to-sifs0"/>
+    <ctl name="ABOX VDSP1" value="dualpath-speaker-rvp-headset"/>
+    <ctl name="ABOX VDSP0" value="bdmixer-normal"/>
+    <ctl name="ABOX BTSCO RVP MODE" value="1"/>
+  </path>
+  <path name="media-speaker-rvp-ext-bt-sco-headset">
+    <path name="dev-dual-speaker"/>
+    <path name="route-rvp-ext-playback"/>
+    <path name="set-nsrc2-bridge"/>
+    <path name="route-dualpath-spk-playback"/>
+    <path name="route-rdmas-to-sifs0"/>
+    <ctl name="ABOX VDSP1" value="dualpath-speaker-rvp-headset"/>
+    <ctl name="ABOX VDSP0" value="bdmixer-normal"/>
+    <ctl name="ABOX BTSCO RVP MODE" value="2"/>
+  </path>
+  <path name="media-speaker-bottom-rvp-ext-bt-sco-headset">
+    <path name="dev-speaker-bottom"/>
+    <path name="route-rvp-ext-playback"/>
+    <path name="set-nsrc2-bridge"/>
+    <path name="route-dualpath-spk-playback"/>
+    <path name="route-rdmas-to-sifs0"/>
+    <ctl name="ABOX VDSP1" value="dualpath-speaker-rvp-headset"/>
+    <ctl name="ABOX VDSP0" value="bdmixer-normal"/>
+    <ctl name="ABOX BTSCO RVP MODE" value="2"/>
   </path>
   <path name="media-speaker-bt-a2dp-headphone">
     <path name="dev-dual-speaker"/>
@@ -4093,7 +3828,6 @@
     <path name="route-rdmas-to-sifs0"/>
     <ctl name="ABOX VDSP1" value="dualpath-speaker-bta2dp"/>
     <ctl name="ABOX VDSP0" value="bdmixer-normal"/>
-    <ctl name="ABOX VDSP3" value="rdma2-vpcmout"/>
   </path>
   <path name="media-speaker-bottom-bt-a2dp-headphone">
     <path name="dev-speaker-bottom"/>
@@ -4103,7 +3837,6 @@
     <path name="route-rdmas-to-sifs0"/>
     <ctl name="ABOX VDSP1" value="dualpath-speaker-bta2dp"/>
     <ctl name="ABOX VDSP0" value="bdmixer-normal"/>
-    <ctl name="ABOX VDSP3" value="rdma2-vpcmout"/>
   </path>
   <path name="media-speaker-ble-headset">
     <path name="dev-dual-speaker"/>
@@ -4131,7 +3864,6 @@
     <path name="route-rdmas-to-sifs0"/>
     <ctl name="ABOX VDSP1" value="dualpath-speaker"/>
     <ctl name="ABOX VDSP0" value="bdmixer-normal"/>
-    <ctl name="ABOX VDSP3" value="rdma2-vpcmout"/>
   </path>
   <path name="media-speaker-bottom-usb-headset">
     <path name="dev-speaker-bottom"/>
@@ -4141,7 +3873,6 @@
     <path name="route-rdmas-to-sifs0"/>
     <ctl name="ABOX VDSP1" value="dualpath-speaker"/>
     <ctl name="ABOX VDSP0" value="bdmixer-normal"/>
-    <ctl name="ABOX VDSP3" value="rdma2-vpcmout"/>
   </path>
   <path name="media-speaker-async-usb-headset">
     <path name="dev-dual-speaker"/>
@@ -4151,7 +3882,6 @@
     <path name="route-rdmas-to-sifs0"/>
     <ctl name="ABOX VDSP1" value="dualpath-speaker-asyncusb"/>
     <ctl name="ABOX VDSP0" value="bdmixer-normal"/>
-    <ctl name="ABOX VDSP3" value="rdma2-vpcmout"/>
   </path>
   <path name="media-speaker-bottom-async-usb-headset">
     <path name="dev-speaker-bottom"/>
@@ -4161,10 +3891,10 @@
     <path name="route-rdmas-to-sifs0"/>
     <ctl name="ABOX VDSP1" value="dualpath-speaker-asyncusb"/>
     <ctl name="ABOX VDSP0" value="bdmixer-normal"/>
-    <ctl name="ABOX VDSP3" value="rdma2-vpcmout"/>
   </path>
   <!-- USBFM Radio paths -->
   <path name="route-usbfm_radio-comp-pipeline">
+    <ctl name="ABOX WDMA2 Width" value="16"/>
     <path name="route-udma-to-nsrc2"/>
     <path name="route-nsrc2-to-wdma2"/>
     <ctl name="ABOX VDSP2" value="usbfm-wdma2-bdsrccom6"/>
@@ -4211,6 +3941,16 @@
   <path name="remote_mic-bt-sco-headset">
     <ctl name="ABOX OEM NXP Mode" value="3"/>
     <path name="media-bt-sco-headset"/>
+    <ctl name="ABOX VDSP2" value="rmic-tdmdemux4-txse-bdsrccom6"/>
+  </path>
+  <path name="remote_mic-rvp-bt-sco-headset">
+    <ctl name="ABOX OEM NXP Mode" value="3"/>
+    <path name="media-rvp-bt-sco-headset"/>
+    <ctl name="ABOX VDSP2" value="rmic-tdmdemux4-txse-bdsrccom6"/>
+  </path>
+  <path name="remote_mic-rvp-ext-bt-sco-headset">
+    <ctl name="ABOX OEM NXP Mode" value="3"/>
+    <path name="media-rvp-ext-bt-sco-headset"/>
     <ctl name="ABOX VDSP2" value="rmic-tdmdemux4-txse-bdsrccom6"/>
   </path>
   <path name="remote_mic-usb-headset">
@@ -4274,6 +4014,24 @@
   <path name="ringtone-speaker-bottom-bt-sco-headset">
     <path name="media-speaker-bottom-bt-sco-headset"/>
   </path>
+  <path name="ringtone-rvp-bt-sco-headset">
+    <path name="media-rvp-bt-sco-headset"/>
+  </path>
+  <path name="ringtone-speaker-rvp-bt-sco-headset">
+    <path name="media-speaker-rvp-bt-sco-headset"/>
+  </path>
+  <path name="ringtone-speaker-bottom-rvp-bt-sco-headset">
+    <path name="media-speaker-bottom-rvp-bt-sco-headset"/>
+  </path>
+  <path name="ringtone-rvp-ext-bt-sco-headset">
+    <path name="media-rvp-ext-bt-sco-headset"/>
+  </path>
+  <path name="ringtone-speaker-rvp-ext-bt-sco-headset">
+    <path name="media-speaker-rvp-ext-bt-sco-headset"/>
+  </path>
+  <path name="ringtone-speaker-bottom-rvp-ext-bt-sco-headset">
+    <path name="media-speaker-bottom-rvp-ext-bt-sco-headset"/>
+  </path>
   <path name="ringtone-ble-headset">
     <path name="media-ble-headset"/>
   </path>
@@ -4296,27 +4054,43 @@
     <path name="media-speaker-bottom-async-usb-headset"/>
   </path>
   <!-- APCall(Communication) playback paths -->
-  <path name="route-apcall-spkrcv-playback">
+  <path name="route-apcall-rcv-playback">
     <ctl name="ABOX SIFS0 Width" value="32"/>
-    <ctl name="ABOX SIFS0 Channel" value="4"/>
+    <ctl name="ABOX SIFS0 Channel" value="2"/>
     <path name="route-sifs0-to-uaif1"/>
     <path name="route-rdmas-to-sifs0"/>
     <ctl name="ABOX VDSP0" value="bdmixer-apcall-rxse-callrec"/>
-    <ctl name="ABOX VDSP3" value="rdma2-vpcmout"/>
+  </path>
+  <path name="route-apcall-spk-playback">
+    <path name="set-wdma9-wdma4-48khz-32bit-2ch-pdsz10-config"/>
+    <path name="set-rdma7-48khz-32bit-2ch-pdsz10-config"/>
+    <ctl name="ABOX SIFS0 Width" value="32"/>
+    <ctl name="ABOX SIFS0 Channel" value="2"/>
+    <path name="route-sifs0-to-nsrc9"/>
+    <path name="route-nsrc9-to-wdma9"/>
+    <path name="route-rdma7-to-sifs1"/>
+    <path name="route-sifs1-to-uaif1"/>
+    <path name="route-uaif1-to-nsrc4"/>
+    <path name="route-nsrc4-to-wdma4"/>
+    <path name="route-rdmas-to-sifs0"/>
+    <ctl name="ABOX VDSP0" value="bdmixer-apcall-rxse-callrec"/>
+    <ctl name="ABOX VDSP1" value="speaker-ampprotection-playback"/>
+    <ctl name="ABOX VDSP3" value="rdma2-sbll-vpcmout"/>
   </path>
   <path name="communication-handset">
     <path name="dev-handset"/>
-    <path name="route-apcall-spkrcv-playback"/>
-    <ctl name="ABOX VDSP3" value="rdma2-vpcmout"/>
+    <ctl name="SPK Profile" value="voip_rcv"/>
+    <path name="route-apcall-rcv-playback"/>
   </path>
   <path name="communication-speaker">
     <path name="dev-dual-speaker"/>
-    <path name="route-apcall-spkrcv-playback"/>
+    <ctl name="SPK Profile" value="call_spk"/>
+    <path name="route-apcall-spk-playback"/>
   </path>
   <path name="communication-speaker-bottom">
     <path name="dev-speaker-bottom"/>
-    <path name="route-apcall-spkrcv-playback"/>
-    <ctl name="ABOX VDSP3" value="rdma2-vpcmout"/>
+    <ctl name="SPK Profile" value="call_spk"/>
+    <path name="route-apcall-spk-playback"/>
   </path>
   <path name="communication-gaming-speaker">
     <path name="communication-speaker"/>
@@ -4341,24 +4115,44 @@
     <path name="route-rdmas-to-sifs0"/>
     <ctl name="ABOX VDSP0" value="bdmixer-apcall-rxse-callrec"/>
   </path>
+  <path name="communication-rvp-bt-sco-headset">
+    <path name="route-call-rvp-playback"/>
+    <path name="route-rdmas-to-sifs0"/>
+    <ctl name="ABOX VDSP0" value="bdmixer-apcall-rxse-callrec"/>
+    <ctl name="ABOX VDSP1" value="rvp-playback"/>
+    <ctl name="ABOX BTSCO RVP MODE" value="1"/>
+  </path>
+  <path name="communication-rvp-ext-bt-sco-headset">
+    <path name="route-call-rvp-ext-playback"/>
+    <path name="route-rdmas-to-sifs0"/>
+    <ctl name="ABOX VDSP0" value="bdmixer-apcall-rxse-callrec"/>
+    <ctl name="ABOX VDSP1" value="rvp-playback"/>
+    <ctl name="ABOX BTSCO RVP MODE" value="2"/>
+  </path>
   <path name="communication-usb-headset">
     <path name="route-usb-playback"/>
     <path name="route-rdmas-to-sifs0"/>
     <ctl name="ABOX VDSP0" value="bdmixer-apcall-rxse-callrec"/>
-    <ctl name="ABOX VDSP3" value="rdma2-vpcmout"/>
   </path>
   <path name="communication-async-usb-headset">
     <path name="route-asyncusb-playback"/>
     <path name="route-rdmas-to-sifs0"/>
     <ctl name="ABOX VDSP0" value="bdmixer-apcall-rxse-callrec"/>
     <ctl name="ABOX VDSP1" value="asyncusb-playback"/>
-    <ctl name="ABOX VDSP3" value="rdma2-vpcmout"/>
   </path>
   <path name="communication-ble-headset">
     <path name="route-call-ble-playback"/>
     <path name="route-rdmas-to-sifs0"/>
     <ctl name="ABOX VDSP0" value="bdmixer-apcall-rxse-callrec"/>
     <ctl name="ABOX VDSP1" value="ble-playback"/>
+  </path>
+  <path name="communication-aux-digital">
+    <path name="set-wdma3-48k-16bit-2ch-pdsz10-config"/>
+    <path name="route-sifs0-to-nsrc3"/>
+    <path name="route-nsrc3-to-wdma3"/>
+    <path name="route-rdmas-to-sifs0"/>
+    <ctl name="ABOX VDSP0" value="bdmixer-normal"/>
+    <ctl name="ABOX VDSP1" value="aux-playback"/>
   </path>
   <!-- samsung voip fmc playback -->
   <path name="samsung_voip_fmc-handset">
@@ -4379,6 +4173,12 @@
   <path name="samsung_voip_fmc-bt-sco-headset">
     <path name="communication-bt-sco-headset"/>
   </path>
+  <path name="samsung_voip_fmc-rvp-bt-sco-headset">
+    <path name="communication-rvp-bt-sco-headset"/>
+  </path>
+  <path name="samsung_voip_fmc-rvp-ext-bt-sco-headset">
+    <path name="communication-rvp-ext-bt-sco-headset"/>
+  </path>
   <path name="samsung_voip_fmc-usb-headset">
     <path name="communication-usb-headset"/>
   </path>
@@ -4387,6 +4187,9 @@
   </path>
   <path name="samsung_voip_fmc-ble-headset">
     <path name="communication-ble-headset"/>
+  </path>
+  <path name="samsung_voip_fmc-aux-digital">
+    <path name="communication-aux-digital"/>
   </path>
   <!-- VoIP playback paths -->
   <path name="voip-handset">
@@ -4407,6 +4210,12 @@
   <path name="voip-bt-sco-headset">
     <path name="communication-bt-sco-headset"/>
   </path>
+  <path name="voip-rvp-bt-sco-headset">
+    <path name="communication-rvp-bt-sco-headset"/>
+  </path>
+  <path name="voip-rvp-ext-bt-sco-headset">
+    <path name="communication-rvp-ext-bt-sco-headset"/>
+  </path>
   <path name="voip-usb-headset">
     <path name="communication-usb-headset"/>
   </path>
@@ -4415,6 +4224,9 @@
   </path>
   <path name="voip-ble-headset">
     <path name="communication-ble-headset"/>
+  </path>
+  <path name="voip-aux-digital">
+    <path name="communication-aux-digital"/>
   </path>
   <!-- WiFICall playback paths -->
   <!-- WiFiCall AP NB -->
@@ -4436,6 +4248,12 @@
   <path name="wificall_nb-bt-sco-headset">
     <path name="communication-bt-sco-headset"/>
   </path>
+  <path name="wificall_nb-rvp-bt-sco-headset">
+    <path name="communication-rvp-bt-sco-headset"/>
+  </path>
+  <path name="wificall_nb-rvp-ext-bt-sco-headset">
+    <path name="communication-rvp-ext-bt-sco-headset"/>
+  </path>
   <path name="wificall_nb-usb-headset">
     <path name="communication-usb-headset"/>
   </path>
@@ -4444,6 +4262,9 @@
   </path>
   <path name="wificall_nb-ble-headset">
     <path name="communication-ble-headset"/>
+  </path>
+  <path name="wificall_nb-aux-digital">
+    <path name="communication-aux-digital"/>
   </path>
   <!-- WiFiCall AP WB -->
   <path name="wificall_wb-handset">
@@ -4464,6 +4285,12 @@
   <path name="wificall_wb-bt-sco-headset">
     <path name="wificall_nb-bt-sco-headset"/>
   </path>
+  <path name="wificall_wb-rvp-bt-sco-headset">
+    <path name="wificall_nb-rvp-bt-sco-headset"/>
+  </path>
+  <path name="wificall_wb-rvp-ext-bt-sco-headset">
+    <path name="wificall_nb-rvp-ext-bt-sco-headset"/>
+  </path>
   <path name="wificall_wb-usb-headset">
     <path name="wificall_nb-usb-headset"/>
   </path>
@@ -4472,6 +4299,9 @@
   </path>
   <path name="wificall_wb-ble-headset">
     <path name="wificall_nb-ble-headset"/>
+  </path>
+  <path name="wificall_wb-aux-digital">
+    <path name="wificall_nb-aux-digital"/>
   </path>
   <!-- WiFiCall AP EVS -->
   <path name="wificall_evs-handset">
@@ -4491,6 +4321,12 @@
   </path>
   <path name="wificall_evs-bt-sco-headset">
     <path name="wificall_nb-bt-sco-headset"/>
+  </path>
+  <path name="wificall_evs-rvp-bt-sco-headset">
+    <path name="wificall_nb-rvp-bt-sco-headset"/>
+  </path>
+  <path name="wificall_evs-rvp-ext-bt-sco-headset">
+    <path name="wificall_nb-rvp-ext-bt-sco-headset"/>
   </path>
   <path name="wificall_evs-usb-headset">
     <path name="wificall_nb-usb-headset"/>
@@ -4520,6 +4356,12 @@
   <path name="video_call-bt-sco-headset">
     <path name="communication-bt-sco-headset"/>
   </path>
+  <path name="video_call-rvp-bt-sco-headset">
+    <path name="communication-rvp-bt-sco-headset"/>
+  </path>
+  <path name="video_call-rvp-ext-bt-sco-headset">
+    <path name="communication-rvp-ext-bt-sco-headset"/>
+  </path>
   <path name="video_call-usb-headset">
     <path name="communication-usb-headset"/>
   </path>
@@ -4529,32 +4371,53 @@
   <path name="video_call-ble-headset">
     <path name="communication-ble-headset"/>
   </path>
+  <path name="video_call-aux-digital">
+    <path name="communication-aux-digital"/>
+  </path>
   <!-- VoiceCall paths -->
   <!-- Common VoiceCall paths -->
   <path name="incall-handset">
     <path name="dev-handset"/>
-    <path name="route-normal-spkrcv-playback"/>
+    <ctl name="SPK Profile" value="call_rcv"/>
+    <path name="route-normal-rcv-playback"/>
     <path name="route-cpcall-rxse-callrec"/>
   </path>
   <path name="incall-speaker">
     <path name="dev-dual-speaker"/>
-    <path name="route-normal-spkrcv-playback"/>
-    <path name="route-cpcall-rxse-callrec"/>
+    <ctl name="SPK Profile" value="call_spk"/>
+    <path name="route-normal-spk-playback"/>
+    <path name="route-cpcall-sbll-rxse-callrec"/>
   </path>
   <path name="incall-speaker-top">
     <path name="dev-speaker-top"/>
-    <path name="route-normal-spkrcv-playback"/>
-    <path name="route-cpcall-rxse-callrec"/>
+    <ctl name="SPK Profile" value="call_spk"/>
+    <path name="route-normal-spk-playback"/>
+    <path name="route-cpcall-sbll-rxse-callrec"/>
   </path>
   <path name="incall-speaker-bottom">
     <path name="dev-speaker-bottom"/>
-    <path name="route-normal-spkrcv-playback"/>
-    <path name="route-cpcall-rxse-callrec"/>
+    <ctl name="SPK Profile" value="call_spk"/>
+    <path name="route-normal-spk-playback"/>
+    <path name="route-cpcall-sbll-rxse-callrec"/>
   </path>
   <path name="incall-bt-sco-headset">
     <path name="route-sifs0-to-uaif2"/>
     <path name="route-rdmas-to-sifs0"/>
     <path name="route-cpcall-rxse-callrec"/>
+  </path>
+  <path name="incall-rvp-bt-sco-headset">
+    <path name="route-call-rvp-playback"/>
+    <path name="route-rdmas-to-sifs0"/>
+    <ctl name="ABOX VDSP1" value="rvp-playback"/>
+    <path name="route-cpcall-rxse-callrec"/>
+    <ctl name="ABOX BTSCO RVP MODE" value="1"/>
+  </path>
+  <path name="incall-rvp-ext-bt-sco-headset">
+    <path name="route-call-rvp-playback"/>
+    <path name="route-rdmas-to-sifs0"/>
+    <ctl name="ABOX VDSP1" value="rvp-playback"/>
+    <path name="route-cpcall-rxse-callrec"/>
+    <ctl name="ABOX BTSCO RVP MODE" value="2"/>
   </path>
   <path name="incall-usb-headset">
     <path name="route-usb-playback"/>
@@ -4577,7 +4440,6 @@
   <path name="incall-hearing-aid">
     <path name="route-sifs0-to-uaif2"/>
     <path name="route-rdmas-to-sifs0"/>
-    <ctl name="ABOX VDSP3" value="rdma2-vpcmout"/>
     <path name="route-cpcall-rxse-callrec"/>
   </path>
   <!-- VoiceCall CP NB -->
@@ -4601,6 +4463,14 @@
   </path>
   <path name="incall_nb-bt-sco-headset">
     <path name="incall-bt-sco-headset"/>
+    <ctl name="ABOX Sound Type" value="BTVOICE"/>
+  </path>
+  <path name="incall_nb-rvp-bt-sco-headset">
+    <path name="incall-rvp-bt-sco-headset"/>
+    <ctl name="ABOX Sound Type" value="BTVOICE"/>
+  </path>
+  <path name="incall_nb-rvp-ext-bt-sco-headset">
+    <path name="incall-rvp-ext-bt-sco-headset"/>
     <ctl name="ABOX Sound Type" value="BTVOICE"/>
   </path>
   <path name="incall_nb-usb-headset">
@@ -4638,6 +4508,12 @@
   <path name="incall_wb-bt-sco-headset">
     <path name="incall_nb-bt-sco-headset"/>
   </path>
+  <path name="incall_wb-rvp-bt-sco-headset">
+    <path name="incall_nb-rvp-bt-sco-headset"/>
+  </path>
+  <path name="incall_wb-rvp-ext-bt-sco-headset">
+    <path name="incall_nb-rvp-ext-bt-sco-headset"/>
+  </path>
   <path name="incall_wb-usb-headset">
     <path name="incall_nb-usb-headset"/>
   </path>
@@ -4654,22 +4530,25 @@
   <path name="incall_fb-handset">
     <path name="dev-handset"/>
     <path name="route-normal-spkrcv-playback"/>
+    <ctl name="SPK Profile" value="call_rcv"/>
     <path name="route-fb-cpcall-rxse-callrec"/>
   </path>
   <path name="incall_fb-speaker">
     <path name="dev-dual-speaker"/>
     <path name="route-normal-spkrcv-playback"/>
-    <path name="route-fb-cpcall-rxse-callrec"/>
+    <ctl name="SPK Profile" value="call_spk"/>
+    <path name="route-fb-cpcall-sbll-rxse-callrec"/>
   </path>
   <path name="incall_fb-speaker-top">
     <path name="dev-speaker-top"/>
     <path name="route-normal-spkrcv-playback"/>
-    <path name="route-cpcall-rxse-callrec"/>
+    <path name="route-fb-cpcall-sbll-rxse-callrec"/>
   </path>
   <path name="incall_fb-speaker-bottom">
     <path name="dev-speaker-bottom"/>
     <path name="route-normal-spkrcv-playback"/>
-    <path name="route-fb-cpcall-rxse-callrec"/>
+    <ctl name="SPK Profile" value="call_spk"/>
+    <path name="route-fb-cpcall-sbll-rxse-callrec"/>
   </path>
   <path name="incall_fb-dex-speaker">
     <path name="incall_fb-speaker"/>
@@ -4682,6 +4561,22 @@
     <path name="route-rdmas-to-sifs0"/>
     <ctl name="ABOX Sound Type" value="BTVOICE"/>
     <path name="route-fb-cpcall-rxse-callrec"/>
+  </path>
+  <path name="incall_fb-rvp-bt-sco-headset">
+    <path name="route-call-rvp-playback"/>
+    <path name="route-rdmas-to-sifs0"/>
+    <ctl name="ABOX VDSP1" value="rvp-playback"/>
+    <ctl name="ABOX Sound Type" value="BTVOICE"/>
+    <path name="route-fb-cpcall-rxse-callrec"/>
+    <ctl name="ABOX BTSCO RVP MODE" value="1"/>
+  </path>
+  <path name="incall_fb-rvp-ext-bt-sco-headset">
+    <path name="route-call-rvp-ext-playback"/>
+    <path name="route-rdmas-to-sifs0"/>
+    <ctl name="ABOX VDSP1" value="rvp-playback"/>
+    <ctl name="ABOX Sound Type" value="BTVOICE"/>
+    <path name="route-fb-cpcall-rxse-callrec"/>
+    <ctl name="ABOX BTSCO RVP MODE" value="2"/>
   </path>
   <path name="incall_fb-usb-headset">
     <path name="route-usb-playback"/>
@@ -4707,7 +4602,6 @@
   <path name="incall_fb-hearing-aid">
     <path name="route-sifs0-to-uaif2"/>
     <path name="route-rdmas-to-sifs0"/>
-    <ctl name="ABOX VDSP3" value="rdma2-vpcmout"/>
     <path name="route-fb-cpcall-rxse-callrec"/>
   </path>
   <!-- VoLTECall CP NB -->
@@ -4728,6 +4622,12 @@
   </path>
   <path name="volte_cp_nb-bt-sco-headset">
     <path name="incall_nb-bt-sco-headset"/>
+  </path>
+  <path name="volte_cp_nb-rvp-bt-sco-headset">
+    <path name="incall_nb-rvp-bt-sco-headset"/>
+  </path>
+  <path name="volte_cp_nb-rvp-ext-bt-sco-headset">
+    <path name="incall_nb-rvp-ext-bt-sco-headset"/>
   </path>
   <path name="volte_cp_nb-usb-headset">
     <path name="incall_nb-usb-headset"/>
@@ -4760,6 +4660,12 @@
   <path name="volte_cp_wb-bt-sco-headset">
     <path name="incall_wb-bt-sco-headset"/>
   </path>
+  <path name="volte_cp_wb-rvp-bt-sco-headset">
+    <path name="incall_wb-rvp-bt-sco-headset"/>
+  </path>
+  <path name="volte_cp_wb-rvp-ext-bt-sco-headset">
+    <path name="incall_wb-rvp-ext-bt-sco-headset"/>
+  </path>
   <path name="volte_cp_wb-usb-headset">
     <path name="incall_wb-usb-headset"/>
   </path>
@@ -4790,6 +4696,12 @@
   </path>
   <path name="volte_cp_evs-bt-sco-headset">
     <path name="incall_nb-bt-sco-headset"/>
+  </path>
+  <path name="volte_cp_evs-rvp-bt-sco-headset">
+    <path name="incall_nb-rvp-bt-sco-headset"/>
+  </path>
+  <path name="volte_cp_evs-rvp-ext-bt-sco-headset">
+    <path name="incall_nb-rvp-ext-bt-sco-headset"/>
   </path>
   <path name="volte_cp_evs-usb-headset">
     <path name="incall_nb-usb-headset"/>
@@ -4822,6 +4734,12 @@
   <path name="volte_cp_fb-bt-sco-headset">
     <path name="incall_fb-bt-sco-headset"/>
   </path>
+  <path name="volte_cp_fb-rvp-bt-sco-headset">
+    <path name="incall_fb-rvp-bt-sco-headset"/>
+  </path>
+  <path name="volte_cp_fb-rvp-ext-bt-sco-headset">
+    <path name="incall_fb-rvp-ext-bt-sco-headset"/>
+  </path>
   <path name="volte_cp_fb-usb-headset">
     <path name="incall_fb-usb-headset"/>
   </path>
@@ -4852,6 +4770,12 @@
   </path>
   <path name="volte_vt_cp_nb-bt-sco-headset">
     <path name="incall_nb-bt-sco-headset"/>
+  </path>
+  <path name="volte_vt_cp_nb-rvp-bt-sco-headset">
+    <path name="incall_nb-rvp-bt-sco-headset"/>
+  </path>
+  <path name="volte_vt_cp_nb-rvp-ext-bt-sco-headset">
+    <path name="incall_nb-rvp-ext-bt-sco-headset"/>
   </path>
   <path name="volte_vt_cp_nb-usb-headset">
     <path name="incall_nb-usb-headset"/>
@@ -4884,6 +4808,12 @@
   <path name="volte_vt_cp_wb-bt-sco-headset">
     <path name="incall_wb-bt-sco-headset"/>
   </path>
+  <path name="volte_vt_cp_wb-rvp-bt-sco-headset">
+    <path name="incall_wb-rvp-bt-sco-headset"/>
+  </path>
+  <path name="volte_vt_cp_wb-rvp-ext-bt-sco-headset">
+    <path name="incall_wb-rvp-ext-bt-sco-headset"/>
+  </path>
   <path name="volte_vt_cp_wb-usb-headset">
     <path name="incall_wb-usb-headset"/>
   </path>
@@ -4914,6 +4844,12 @@
   </path>
   <path name="volte_vt_cp_evs-bt-sco-headset">
     <path name="volte_cp_evs-bt-sco-headset"/>
+  </path>
+  <path name="volte_vt_cp_evs-rvp-bt-sco-headset">
+    <path name="volte_cp_evs-rvp-bt-sco-headset"/>
+  </path>
+  <path name="volte_vt_cp_evs-rvp-ext-bt-sco-headset">
+    <path name="volte_cp_evs-rvp-ext-bt-sco-headset"/>
   </path>
   <path name="volte_vt_cp_evs-usb-headset">
     <path name="volte_cp_evs-usb-headset"/>
@@ -4946,6 +4882,12 @@
   <path name="volte_vt_cp_fb-bt-sco-headset">
     <path name="incall_fb-bt-sco-headset"/>
   </path>
+  <path name="volte_vt_cp_fb-rvp-bt-sco-headset">
+    <path name="incall_fb-rvp-bt-sco-headset"/>
+  </path>
+  <path name="volte_vt_cp_fb-rvp-ext-bt-sco-headset">
+    <path name="incall_fb-rvp-ext-bt-sco-headset"/>
+  </path>
   <path name="volte_vt_cp_fb-usb-headset">
     <path name="incall_fb-usb-headset"/>
   </path>
@@ -4971,6 +4913,7 @@
   <!-- AP TTY Mode -->
   <path name="ap_tty_mode-handset">
     <path name="media-handset"/>
+    <ctl name="SPK Profile" value="call_rcv"/>
   </path>
   <path name="ap_tty_mode-usb-headset">
     <path name="media-usb-headset"/>
@@ -4986,7 +4929,6 @@
     <!-- AP Rx -> CP Tx -->
     <path name="set-rdma5-for-cpcallfwd"/>
     <path name="route-callfwd-rdmas-to-sifs0"/>
-    <ctl name="ABOX VDSP3" value="rdma2-vpcmout"/>
     <!-- CP Rx -> AP Tx -->
     <path name="route-rdma5-to-sifs4"/>
     <path name="route-sifs4-to-nsrc4"/>
@@ -4999,6 +4941,17 @@
     <!-- Tx2Rx -->
     <ctl name="ABOX SPUS OUT4" value="SIFS2"/>
     <ctl name="ABOX SIFS2" value="SPUS OUT4"/>
+  </path>
+  <path name="set-subdevice-ble">
+    <path name="route-rdma8-to-sifs5"/>
+    <path name="route-sifs5-to-nsrc10"/>
+    <path name="route-nsrc10-to-wdma10"/>
+    <path name="route-rdma4-to-sifs2"/>
+    <path name="route-sifs2-to-uaif2"/>
+    <ctl name="ABOX FWDOUT_3" value="WDMA10"/>
+    <path name="set-wdma10-rdma4-16bit-2ch-pdsz10-config"/>
+    <ctl name="ABOX VDSP8" value="subdevice-ble-playback"/>
+    <!--ctl name="ABOX Sound Type" value="BTVOICE" /-->
   </path>
   <!-- Input mixer settings -->
   <!-- Capture paths -->
@@ -5042,6 +4995,18 @@
     <path name="set-wdma1-16bit-2ch-pdsz2-config"/>
     <path name="route-uaif2-to-wdma1"/>
     <ctl name="ABOX VDSP4" value="wdma1-normal-capture"/>
+  </path>
+  <path name="media-rvp-bt-sco-headset-in">
+    <path name="set-wdma1-48k-16bit-2ch-pdsz7p5-config"/>
+    <path name="route-uaif2-to-wdma1"/>
+    <ctl name="ABOX VDSP4" value="wdma1-rvp-capture"/>
+    <ctl name="ABOX BTSCO RVP MODE" value="1"/>
+  </path>
+  <path name="media-rvp-ext-bt-sco-headset-in">
+    <path name="set-wdma1-48k-16bit-2ch-pdsz7p5-config"/>
+    <path name="route-uaif2-to-wdma1"/>
+    <ctl name="ABOX VDSP4" value="wdma1-rvp-capture"/>
+    <ctl name="ABOX BTSCO RVP MODE" value="2"/>
   </path>
   <path name="media-usb-headset-mic">
     <path name="set-wdma1-16bit-2ch-pdsz2-config"/>
@@ -5106,7 +5071,7 @@
   </path>
   <path name="recording-dualmic">
     <path name="dev-dual-invert-mic"/>
-    <path name="route-seriallif-16bit-to-wdma1"/>
+    <path name="route-seriallif-24bit-to-wdma1"/>
     <ctl name="ABOX VDSP4" value="wdma1-tdmdemux4-normal-capture"/>
     <path name="set-atune-configs-spum0-wdma1"/>
   </path>
@@ -5115,6 +5080,12 @@
   </path>
   <path name="recording-bt-sco-headset-in">
     <path name="media-bt-sco-headset-in"/>
+  </path>
+  <path name="recording-rvp-bt-sco-headset-in">
+    <path name="media-rvp-bt-sco-headset-in"/>
+  </path>
+  <path name="recording-rvp-ext-bt-sco-headset-in">
+    <path name="media-rvp-ext-bt-sco-headset-in"/>
   </path>
   <path name="recording-usb-headset-mic">
     <path name="media-usb-headset-mic"/>
@@ -5163,11 +5134,60 @@
   </path>
   <path name="camcorder-multi-mic-bt-sco-headset-in">
     <path name="dev-multi-mic"/>
-    <path name="set-wdma7-16bit-2ch-pdsz2-config"/>
+    <path name="set-wdma7-48k-16bit-2ch-pdsz2-config"/>
     <path name="route-uaif2-to-wdma7"/>
     <path name="route-seriallif-24bit-to-wdma1"/>
     <ctl name="ABOX VDSP4" value="wdma1-tdmdemux3-wdma7-btsco-cam-capture"/>
     <path name="set-atune-configs-spum0-wdma1"/>
+  </path>
+  <path name="camcorder-multi-mic-rvp-bt-sco-headset-in">
+    <path name="dev-multi-mic"/>
+    <path name="set-wdma7-48k-16bit-2ch-pdsz7p5-config"/>
+    <path name="route-uaif2-to-wdma7"/>
+    <path name="route-seriallif-24bit-to-wdma1-pdsz10"/>
+    <ctl name="ABOX VDSP4" value="wdma1-tdmdemux3-wdma7-rvp-cam-capture"/>
+    <path name="set-atune-configs-spum0-wdma1"/>
+    <ctl name="ABOX BTSCO RVP MODE" value="1"/>
+  </path>
+  <path name="camcorder-multi-mic-rvp-ext-bt-sco-headset-in">
+    <path name="dev-multi-mic"/>
+    <path name="set-wdma7-48k-16bit-2ch-pdsz7p5-config"/>
+    <path name="route-uaif2-to-wdma7"/>
+    <path name="route-seriallif-24bit-to-wdma1-pdsz10"/>
+    <ctl name="ABOX VDSP4" value="wdma1-tdmdemux3-wdma7-rvp-cam-capture"/>
+    <path name="set-atune-configs-spum0-wdma1"/>
+    <ctl name="ABOX BTSCO RVP MODE" value="2"/>
+  </path>
+  <!-- performance Input paths -->
+  <path name="performance-mic">
+    <path name="media-mic"/>
+  </path>
+  <path name="performance-2nd-mic">
+    <path name="media-2nd-mic"/>
+  </path>
+  <path name="performance-dualmic">
+    <path name="media-dualmic"/>
+  </path>
+  <path name="performance-headphone-mic">
+    <path name="performance-mic"/>
+  </path>
+  <path name="performance-bt-sco-headset-in">
+    <path name="media-bt-sco-headset-in"/>
+  </path>
+  <path name="performance-rvp-bt-sco-headset-in">
+    <path name="media-rvp-bt-sco-headset-in"/>
+  </path>
+  <path name="performance-rvp-ext-bt-sco-headset-in">
+    <path name="media-rvp-ext-bt-sco-headset-in"/>
+  </path>
+  <path name="performance-usb-headset-mic">
+    <path name="media-usb-headset-mic"/>
+  </path>
+  <path name="performance-async-usb-headset-mic">
+    <path name="media-async-usb-headset-mic"/>
+  </path>
+  <path name="performance-ble-headset-mic">
+    <path name="media-ble-headset-mic"/>
   </path>
   <!-- Recognition Input paths -->
   <path name="recognition-mic">
@@ -5181,6 +5201,12 @@
   </path>
   <path name="recognition-bt-sco-headset-in">
     <path name="media-bt-sco-headset-in"/>
+  </path>
+  <path name="recognition-rvp-bt-sco-headset-in">
+    <path name="media-rvp-bt-sco-headset-in"/>
+  </path>
+  <path name="recognition-rvp-ext-bt-sco-headset-in">
+    <path name="media-rvp-ext-bt-sco-headset-in"/>
   </path>
   <path name="recognition-usb-headset-mic">
     <path name="media-usb-headset-mic"/>
@@ -5204,6 +5230,12 @@
   <path name="bargein_samsung_engine-bt-sco-headset-in">
     <path name="media-bt-sco-headset-in"/>
   </path>
+  <path name="bargein_samsung_engine-rvp-bt-sco-headset-in">
+    <path name="media-rvp-bt-sco-headset-in"/>
+  </path>
+  <path name="bargein_samsung_engine-rvp-ext-bt-sco-headset-in">
+    <path name="media-rvp-ext-bt-sco-headset-in"/>
+  </path>
   <path name="bargein_samsung_engine-usb-headset-mic">
     <path name="route-common-bargein-tx"/>
     <path name="route-call-usb-mic"/>
@@ -5219,6 +5251,12 @@
   </path>
   <path name="bargein_external_engine-bt-sco-headset-in">
     <path name="bargein_samsung_engine-bt-sco-headset-in"/>
+  </path>
+  <path name="bargein_external_engine-rvp-bt-sco-headset-in">
+    <path name="bargein_samsung_engine-rvp-bt-sco-headset-in"/>
+  </path>
+  <path name="bargein_external_engine-rvp-ext-bt-sco-headset-in">
+    <path name="bargein_samsung_engine-rvp-ext-bt-sco-headset-in"/>
   </path>
   <path name="bargein_external_engine-usb-headset-mic">
     <path name="bargein_samsung_engine-usb-headset-mic"/>
@@ -5361,6 +5399,12 @@
   <path name="dualmic_samsung_engine-bt-sco-headset-in">
     <path name="media-bt-sco-headset-in"/>
   </path>
+  <path name="dualmic_samsung_engine-rvp-bt-sco-headset-in">
+    <path name="media-rvp-bt-sco-headset-in"/>
+  </path>
+  <path name="dualmic_samsung_engine-rvp-ext-bt-sco-headset-in">
+    <path name="media-rvp-ext-bt-sco-headset-in"/>
+  </path>
   <path name="dualmic_samsung_engine-usb-headset-mic">
     <path name="media-usb-headset-mic"/>
   </path>
@@ -5374,6 +5418,12 @@
   <path name="dualmic_external_engine-bt-sco-headset-in">
     <path name="dualmic_samsung_engine-bt-sco-headset-in"/>
   </path>
+  <path name="dualmic_external_engine-rvp-bt-sco-headset-in">
+    <path name="dualmic_samsung_engine-rvp-bt-sco-headset-in"/>
+  </path>
+  <path name="dualmic_external_engine-rvp-ext-bt-sco-headset-in">
+    <path name="dualmic_samsung_engine-rvp-ext-bt-sco-headset-in"/>
+  </path>
   <path name="dualmic_external_engine-usb-headset-mic">
     <path name="dualmic_samsung_engine-usb-headset-mic"/>
   </path>
@@ -5383,13 +5433,14 @@
   <!-- APCall TX paths -->
   <path name="communication-handset-mic">
     <path name="dev-multi-mic"/>
-    <path name="route-seriallif-apcall-tx"/>
+    <path name="route-seriallif-apcall-handset-tx"/>
   </path>
   <path name="communication-speaker-mic">
-    <path name="communication-handset-mic"/>
+    <path name="dev-multi-mic"/>
+    <path name="route-seriallif-apcall-tx"/>
   </path>
   <path name="communication-speaker-bottom-mic">
-    <path name="communication-handset-mic"/>
+    <path name="communication-speaker-mic"/>
   </path>
   <path name="communication-gaming-speaker-mic">
     <path name="communication-speaker-mic"/>
@@ -5418,6 +5469,20 @@
   </path>
   <path name="communication-bt-sco-nrec-headset-in">
     <path name="communication-bt-sco-headset-in"/>
+  </path>
+  <path name="communication-rvp-bt-sco-headset-in">
+    <path name="route-rvp-apcall-tx"/>
+    <ctl name="ABOX BTSCO RVP MODE" value="1"/>
+  </path>
+  <path name="communication-rvp-bt-sco-nrec-headset-in">
+    <path name="communication-rvp-bt-sco-headset-in"/>
+  </path>
+  <path name="communication-rvp-ext-bt-sco-headset-in">
+    <path name="route-rvp-apcall-tx"/>
+    <ctl name="ABOX BTSCO RVP MODE" value="2"/>
+  </path>
+  <path name="communication-rvp-ext-bt-sco-nrec-headset-in">
+    <path name="communication-rvp-ext-bt-sco-headset-in"/>
   </path>
   <path name="communication-usb-headset-mic">
     <path name="route-usb-apcall-tx"/>
@@ -5449,6 +5514,18 @@
   </path>
   <path name="voip-bt-sco-nrec-headset-in">
     <path name="communication-bt-sco-nrec-headset-in"/>
+  </path>
+  <path name="voip-rvp-bt-sco-headset-in">
+    <path name="communication-rvp-bt-sco-headset-in"/>
+  </path>
+  <path name="voip-rvp-bt-sco-nrec-headset-in">
+    <path name="communication-rvp-bt-sco-nrec-headset-in"/>
+  </path>
+  <path name="voip-rvp-ext-bt-sco-headset-in">
+    <path name="communication-rvp-ext-bt-sco-headset-in"/>
+  </path>
+  <path name="voip-rvp-ext-bt-sco-nrec-headset-in">
+    <path name="communication-rvp-ext-bt-sco-nrec-headset-in"/>
   </path>
   <path name="voip-usb-headset-mic">
     <path name="communication-usb-headset-mic"/>
@@ -5483,6 +5560,18 @@
   </path>
   <path name="samsung_voip_fmc-bt-sco-nrec-headset-in">
     <path name="communication-bt-sco-nrec-headset-in"/>
+  </path>
+  <path name="samsung_voip_fmc-rvp-bt-sco-headset-in">
+    <path name="communication-rvp-bt-sco-headset-in"/>
+  </path>
+  <path name="samsung_voip_fmc-rvp-bt-sco-nrec-headset-in">
+    <path name="communication-rvp-bt-sco-nrec-headset-in"/>
+  </path>
+  <path name="samsung_voip_fmc-rvp-ext-bt-sco-headset-in">
+    <path name="communication-rvp-ext-bt-sco-headset-in"/>
+  </path>
+  <path name="samsung_voip_fmc-rvp-ext-bt-sco-nrec-headset-in">
+    <path name="communication-rvp-ext-bt-sco-nrec-headset-in"/>
   </path>
   <path name="samsung_voip_fmc-usb-headset-mic">
     <path name="communication-usb-headset-mic"/>
@@ -5519,6 +5608,18 @@
   <path name="wificall_nb-bt-sco-nrec-headset-in">
     <path name="communication-bt-sco-nrec-headset-in"/>
   </path>
+  <path name="wificall_nb-rvp-bt-sco-headset-in">
+    <path name="communication-rvp-bt-sco-headset-in"/>
+  </path>
+  <path name="wificall_nb-rvp-bt-sco-nrec-headset-in">
+    <path name="communication-rvp-bt-sco-nrec-headset-in"/>
+  </path>
+  <path name="wificall_nb-rvp-ext-bt-sco-headset-in">
+    <path name="communication-rvp-ext-bt-sco-headset-in"/>
+  </path>
+  <path name="wificall_nb-rvp-ext-bt-sco-nrec-headset-in">
+    <path name="communication-rvp-ext-bt-sco-nrec-headset-in"/>
+  </path>
   <path name="wificall_nb-usb-headset-mic">
     <path name="communication-usb-headset-mic"/>
   </path>
@@ -5552,6 +5653,18 @@
   </path>
   <path name="wificall_wb-bt-sco-nrec-headset-in">
     <path name="wificall_nb-bt-sco-nrec-headset-in"/>
+  </path>
+  <path name="wificall_wb-rvp-bt-sco-headset-in">
+    <path name="wificall_nb-rvp-bt-sco-headset-in"/>
+  </path>
+  <path name="wificall_wb-rvp-bt-sco-nrec-headset-in">
+    <path name="wificall_nb-rvp-bt-sco-nrec-headset-in"/>
+  </path>
+  <path name="wificall_wb-rvp-ext-bt-sco-headset-in">
+    <path name="wificall_nb-rvp-ext-bt-sco-headset-in"/>
+  </path>
+  <path name="wificall_wb-rvp-ext-bt-sco-nrec-headset-in">
+    <path name="wificall_nb-rvp-ext-bt-sco-nrec-headset-in"/>
   </path>
   <path name="wificall_wb-usb-headset-mic">
     <path name="wificall_nb-usb-headset-mic"/>
@@ -5587,6 +5700,18 @@
   <path name="wificall_evs-bt-sco-nrec-headset-in">
     <path name="wificall_nb-bt-sco-nrec-headset-in"/>
   </path>
+  <path name="wificall_evs-rvp-bt-sco-headset-in">
+    <path name="wificall_nb-rvp-bt-sco-headset-in"/>
+  </path>
+  <path name="wificall_evs-rvp-bt-sco-nrec-headset-in">
+    <path name="wificall_nb-rvp-bt-sco-nrec-headset-in"/>
+  </path>
+  <path name="wificall_evs-rvp-ext-bt-sco-headset-in">
+    <path name="wificall_nb-rvp-ext-bt-sco-headset-in"/>
+  </path>
+  <path name="wificall_evs-rvp-ext-bt-sco-nrec-headset-in">
+    <path name="wificall_nb-rvp-ext-bt-sco-nrec-headset-in"/>
+  </path>
   <path name="wificall_evs-usb-headset-mic">
     <path name="wificall_nb-usb-headset-mic"/>
   </path>
@@ -5621,6 +5746,18 @@
   <path name="video_call-bt-sco-nrec-headset-in">
     <path name="wificall_nb-bt-sco-nrec-headset-in"/>
   </path>
+  <path name="video_call-rvp-bt-sco-headset-in">
+    <path name="wificall_nb-rvp-bt-sco-headset-in"/>
+  </path>
+  <path name="video_call-rvp-bt-sco-nrec-headset-in">
+    <path name="wificall_nb-rvp-bt-sco-nrec-headset-in"/>
+  </path>
+  <path name="video_call-rvp-ext-bt-sco-headset-in">
+    <path name="wificall_nb-rvp-ext-bt-sco-headset-in"/>
+  </path>
+  <path name="video_call-rvp-ext-bt-sco-nrec-headset-in">
+    <path name="wificall_nb-rvp-ext-bt-sco-nrec-headset-in"/>
+  </path>
   <path name="video_call-usb-headset-mic">
     <path name="wificall_nb-usb-headset-mic"/>
   </path>
@@ -5634,11 +5771,13 @@
   <!-- VoiceCall CP NB -->
   <path name="incall_nb-handset-mic">
     <path name="dev-multi-mic"/>
-    <path name="route-seriallif-cpcall-tx"/>
+    <path name="route-seriallif-cpcall-handset-tx"/>
     <ctl name="ABOX VDSP5" value="cpcall-seriallif-multimic"/>
   </path>
   <path name="incall_nb-speaker-mic">
-    <path name="incall_nb-handset-mic"/>
+    <path name="dev-multi-mic"/>
+    <path name="route-seriallif-cpcall-tx"/>
+    <ctl name="ABOX VDSP5" value="cpcall-seriallif-multimic"/>
   </path>
   <path name="incall_nb-speaker-bottom-mic">
     <path name="incall_nb-speaker-mic"/>
@@ -5657,6 +5796,16 @@
   <path name="incall_nb-bt-sco-headset-in">
     <path name="route-btsco-cpcall-tx"/>
     <ctl name="ABOX VDSP5" value="cpcall-mic"/>
+  </path>
+  <path name="incall_nb-rvp-bt-sco-headset-in">
+    <path name="route-rvp-cpcall-tx"/>
+    <ctl name="ABOX VDSP5" value="rvp-cpcall-mic"/>
+    <ctl name="ABOX BTSCO RVP MODE" value="1"/>
+  </path>
+  <path name="incall_nb-rvp-ext-bt-sco-headset-in">
+    <path name="route-rvp-cpcall-tx"/>
+    <ctl name="ABOX VDSP5" value="rvp-cpcall-mic"/>
+    <ctl name="ABOX BTSCO RVP MODE" value="2"/>
   </path>
   <path name="incall_nb-usb-headset-mic">
     <path name="route-usb-cpcall-tx"/>
@@ -5697,6 +5846,12 @@
   <path name="incall_wb-bt-sco-headset-in">
     <path name="incall_nb-bt-sco-headset-in"/>
   </path>
+  <path name="incall_wb-rvp-bt-sco-headset-in">
+    <path name="incall_nb-rvp-bt-sco-headset-in"/>
+  </path>
+  <path name="incall_wb-rvp-ext-bt-sco-headset-in">
+    <path name="incall_nb-rvp-ext-bt-sco-headset-in"/>
+  </path>
   <path name="incall_wb-usb-headset-mic">
     <path name="incall_nb-usb-headset-mic"/>
   </path>
@@ -5735,6 +5890,16 @@
   <path name="incall_fb-bt-sco-headset-in">
     <path name="route-btsco-fb-cpcall-tx"/>
     <ctl name="ABOX VDSP5" value="cpcall-mic"/>
+  </path>
+  <path name="incall_fb-rvp-bt-sco-headset-in">
+    <path name="route-rvp-fb-cpcall-tx"/>
+    <ctl name="ABOX VDSP5" value="rvp-cpcall-mic"/>
+    <ctl name="ABOX BTSCO RVP MODE" value="1"/>
+  </path>
+  <path name="incall_fb-rvp-ext-bt-sco-headset-in">
+    <path name="route-rvp-fb-cpcall-tx"/>
+    <ctl name="ABOX VDSP5" value="rvp-cpcall-mic"/>
+    <ctl name="ABOX BTSCO RVP MODE" value="2"/>
   </path>
   <path name="incall_fb-usb-headset-mic">
     <path name="route-usb-fb-cpcall-tx"/>
@@ -5776,6 +5941,12 @@
   <path name="volte_cp_nb-bt-sco-headset-in">
     <path name="incall_nb-bt-sco-headset-in"/>
   </path>
+  <path name="volte_cp_nb-rvp-bt-sco-headset-in">
+    <path name="incall_nb-rvp-bt-sco-headset-in"/>
+  </path>
+  <path name="volte_cp_nb-rvp-ext-bt-sco-headset-in">
+    <path name="incall_nb-rvp-ext-bt-sco-headset-in"/>
+  </path>
   <path name="volte_cp_nb-usb-headset-mic">
     <path name="incall_nb-usb-headset-mic"/>
   </path>
@@ -5809,6 +5980,12 @@
   </path>
   <path name="volte_cp_wb-bt-sco-headset-in">
     <path name="incall_wb-bt-sco-headset-in"/>
+  </path>
+  <path name="volte_cp_wb-rvp-bt-sco-headset-in">
+    <path name="incall_wb-rvp-bt-sco-headset-in"/>
+  </path>
+  <path name="volte_cp_wb-rvp-ext-bt-sco-headset-in">
+    <path name="incall_wb-rvp-ext-bt-sco-headset-in"/>
   </path>
   <path name="volte_cp_wb-usb-headset-mic">
     <path name="incall_wb-usb-headset-mic"/>
@@ -5844,6 +6021,12 @@
   <path name="volte_cp_evs-bt-sco-headset-in">
     <path name="incall_nb-bt-sco-headset-in"/>
   </path>
+  <path name="volte_cp_evs-rvp-bt-sco-headset-in">
+    <path name="incall_nb-rvp-bt-sco-headset-in"/>
+  </path>
+  <path name="volte_cp_evs-rvp-ext-bt-sco-headset-in">
+    <path name="incall_nb-rvp-ext-bt-sco-headset-in"/>
+  </path>
   <path name="volte_cp_evs-usb-headset-mic">
     <path name="incall_nb-usb-headset-mic"/>
   </path>
@@ -5877,6 +6060,12 @@
   </path>
   <path name="volte_cp_fb-bt-sco-headset-in">
     <path name="incall_fb-bt-sco-headset-in"/>
+  </path>
+  <path name="volte_cp_fb-rvp-bt-sco-headset-in">
+    <path name="incall_fb-rvp-bt-sco-headset-in"/>
+  </path>
+  <path name="volte_cp_fb-rvp-ext-bt-sco-headset-in">
+    <path name="incall_fb-rvp-ext-bt-sco-headset-in"/>
   </path>
   <path name="volte_cp_fb-usb-headset-mic">
     <path name="incall_fb-usb-headset-mic"/>
@@ -5913,6 +6102,12 @@
   <path name="volte_vt_cp_nb-bt-sco-headset-in">
     <path name="incall_nb-bt-sco-headset-in"/>
   </path>
+  <path name="volte_vt_cp_nb-rvp-bt-sco-headset-in">
+    <path name="incall_nb-rvp-bt-sco-headset-in"/>
+  </path>
+  <path name="volte_vt_cp_nb-rvp-ext-bt-sco-headset-in">
+    <path name="incall_nb-rvp-ext-bt-sco-headset-in"/>
+  </path>
   <path name="volte_vt_cp_nb-usb-headset-mic">
     <path name="incall_nb-usb-headset-mic"/>
   </path>
@@ -5946,6 +6141,12 @@
   </path>
   <path name="volte_vt_cp_wb-bt-sco-headset-in">
     <path name="incall_wb-bt-sco-headset-in"/>
+  </path>
+  <path name="volte_vt_cp_wb-rvp-bt-sco-headset-in">
+    <path name="incall_wb-rvp-bt-sco-headset-in"/>
+  </path>
+  <path name="volte_vt_cp_wb-rvp-ext-bt-sco-headset-in">
+    <path name="incall_wb-rvp-ext-bt-sco-headset-in"/>
   </path>
   <path name="volte_vt_cp_wb-usb-headset-mic">
     <path name="incall_wb-usb-headset-mic"/>
@@ -5981,6 +6182,12 @@
   <path name="volte_vt_cp_evs-bt-sco-headset-in">
     <path name="volte_cp_evs-bt-sco-headset-in"/>
   </path>
+  <path name="volte_vt_cp_evs-rvp-bt-sco-headset-in">
+    <path name="volte_cp_evs-rvp-bt-sco-headset-in"/>
+  </path>
+  <path name="volte_vt_cp_evs-rvp-ext-bt-sco-headset-in">
+    <path name="volte_cp_evs-rvp-ext-bt-sco-headset-in"/>
+  </path>
   <path name="volte_vt_cp_evs-usb-headset-mic">
     <path name="volte_cp_evs-usb-headset-mic"/>
   </path>
@@ -6014,6 +6221,12 @@
   </path>
   <path name="volte_vt_cp_fb-bt-sco-headset-in">
     <path name="incall_fb-bt-sco-headset-in"/>
+  </path>
+  <path name="volte_vt_cp_fb-rvp-bt-sco-headset-in">
+    <path name="incall_fb-rvp-bt-sco-headset-in"/>
+  </path>
+  <path name="volte_vt_cp_fb-rvp-ext-bt-sco-headset-in">
+    <path name="incall_fb-rvp-ext-bt-sco-headset-in"/>
   </path>
   <path name="volte_vt_cp_fb-usb-headset-mic">
     <path name="incall_fb-usb-headset-mic"/>
@@ -6076,6 +6289,62 @@
   </path>
   <!-- Loopback (no delay) -->
   <!-- Packet Loopback -->
+  <path name="route-rdma3-to-sifs5">
+    <ctl name="ABOX SPUS OUT3" value="SIFS5"/>
+    <ctl name="ABOX SIFS5" value="SPUS OUT3"/>
+  </path>
+  <path name="route-loopback-teletx-rdma3-sifs5-wdma7">
+    <path name="route-sifs5-to-nsrc7"/>
+    <path name="route-nsrc7-to-wdma7"/>
+    <path name="route-rdma3-to-sifs5"/>
+    <ctl name="ABOX FWDOUT_2" value="WDMA7"/>
+  </path>
+  <path name="route-loopback-teletx-rdma3-sifs5-32k-wdma7">
+    <path name="set-wdma7-32k-16bit-2ch-pdsz20ms-config"/>
+    <path name="route-loopback-teletx-rdma3-sifs5-wdma7"/>
+  </path>
+  <path name="route-loopback-incallmusic-cpcall-tx">
+    <ctl name="ABOX WDMA6 Width" value="16"/>
+    <ctl name="ABOX WDMA6 Channel" value="2"/>
+    <ctl name="ABOX WDMA6 Rate" value="32000"/>
+    <ctl name="ABOX WDMA6 Period" value="64"/>
+    <path name="route-sifs0-to-nsrc6-bridge"/>
+    <path name="route-nsrc6-to-wdma6"/>
+    <path name="set-wdma6-asrc-os-cp"/>
+    <path name="route-spkrcv-call-32k-refdata-wdma0"/>
+    <path name="set-wdma0-asrc-os-cp"/>
+    <ctl name="ABOX VDSP6" value="cpcall-txse-callrec"/>
+    <ctl name="ABOX OEM NXP Mode" value="1"/>
+  </path>
+  <path name="route-loopback-rdmas-to-sifs0">
+    <ctl name="ABOX SPUS OUT0" value="SIFS0"/>
+    <ctl name="ABOX SPUS OUT1" value="SIFS0"/>
+    <ctl name="ABOX SPUS OUT2" value="SIFS0"/>
+    <ctl name="ABOX SPUS OUT6" value="SIFS0"/>
+    <ctl name="ABOX SPUS OUT9" value="SIFS0"/>
+    <ctl name="ABOX SPUS OUT11" value="SIFS0"/>
+  </path>
+  <path name="route-loopback-rcv-playback">
+    <ctl name="ABOX SIFS0 Width" value="32"/>
+    <ctl name="ABOX SIFS0 Channel" value="2"/>
+    <path name="route-sifs0-to-uaif1"/>
+    <path name="route-rdmas-to-sifs0"/>
+    <path name="route-loopback-rdmas-to-sifs0"/>
+  </path>
+  <path name="route-loopback-spk-playback">
+    <path name="set-wdma9-wdma4-48khz-32bit-2ch-pdsz10-config"/>
+    <path name="set-rdma7-48khz-32bit-2ch-pdsz10-config"/>
+    <ctl name="ABOX SIFS0 Width" value="32"/>
+    <ctl name="ABOX SIFS0 Channel" value="2"/>
+    <path name="route-sifs0-to-nsrc9"/>
+    <path name="route-nsrc9-to-wdma9"/>
+    <path name="route-rdma7-to-sifs1"/>
+    <path name="route-sifs1-to-uaif1"/>
+    <path name="route-uaif1-to-nsrc4"/>
+    <path name="route-nsrc4-to-wdma4"/>
+    <path name="route-loopback-rdmas-to-sifs0"/>
+    <ctl name="ABOX VDSP1" value="speaker-ampprotection-playback"/>
+  </path>
   <path name="loopback_packet-handset">
     <path name="incall_nb-handset"/>
   </path>
@@ -6097,6 +6366,26 @@
   </path>
   <path name="loopback_packet-lcia-handset">
     <path name="incall_nb-handset"/>
+  </path>
+  <path name="loopback_packet-incallmusic-handset">
+    <path name="dev-handset"/>
+    <path name="route-loopback-rcv-playback"/>
+    <path name="route-loopback-teletx-rdma3-sifs5-32k-wdma7"/>
+    <path name="route-cpcall-rxse-callrec"/>
+    <path name="route-loopback-incallmusic-cpcall-tx"/>
+    <ctl name="ABOX VDSP5" value="cpcall-seriallif-multimic"/>
+    <ctl name="ABOX Sound Type" value="VOICE"/>
+    <ctl name="ABOX DVTx Tx Mute" value="1"/>
+  </path>
+  <path name="loopback_packet-incallmusic-speaker">
+    <path name="dev-speaker-bottom"/>
+    <path name="route-loopback-spk-playback"/>
+    <path name="route-loopback-teletx-rdma3-sifs5-32k-wdma7"/>
+    <path name="route-cpcall-rxse-callrec"/>
+    <path name="route-loopback-incallmusic-cpcall-tx"/>
+    <ctl name="ABOX VDSP5" value="cpcall-seriallif-multimic"/>
+    <ctl name="ABOX Sound Type" value="VOICE"/>
+    <ctl name="ABOX DVTx Tx Mute" value="1"/>
   </path>
   <path name="loopback_packet-internal-rx">
     <path name="incall_nb-handset"/>
@@ -6138,6 +6427,12 @@
   <path name="realtimeloopback-bt-sco-headset">
     <path name="media-bt-sco-headset"/>
   </path>
+  <path name="realtimeloopback-rvp-bt-sco-headset">
+    <path name="media-rvp-bt-sco-headset"/>
+  </path>
+  <path name="realtimeloopback-rvp-ext-bt-sco-headset">
+    <path name="media-rvp-ext-bt-sco-headset"/>
+  </path>
   <path name="realtimeloopback-usb-headset">
     <path name="media-usb-headset"/>
   </path>
@@ -6173,7 +6468,7 @@
   <!-- Packet Loopback Input -->
   <path name="loopback_packet-mic">
     <path name="dev-multi-mic"/>
-    <path name="route-seriallif-cpcall-tx"/>
+    <path name="route-seriallif-cpcall-handset-tx"/>
     <ctl name="ABOX VDSP5" value="cpcall-seriallif-multimic"/>
   </path>
   <path name="loopback_packet-2nd-mic">
@@ -6192,8 +6487,18 @@
     <path name="route-seriallif-cpcall-tx"/>
     <ctl name="ABOX VDSP5" value="cpcall-seriallif-dualmic"/>
   </path>
+  <path name="loopback_packet-handset-mic">
+    <path name="dev-multi-mic"/>
+    <path name="route-seriallif-cpcall-handset-tx"/>
+    <ctl name="ABOX VDSP5" value="cpcall-seriallif-multimic"/>
+  </path>
   <path name="loopback_packet-handset-dualmic">
-    <path name="loopback_packet-dualmic"/>
+    <path name="dev-dual-mic"/>
+    <path name="route-seriallif-cpcall-handset-tx"/>
+    <ctl name="ABOX VDSP5" value="cpcall-seriallif-multimic"/>
+  </path>
+  <path name="loopback_packet-speaker-mic">
+    <path name="loopback_packet-mic"/>
   </path>
   <path name="loopback_packet-speaker-dualmic">
     <path name="loopback_packet-dualmic"/>
@@ -6250,12 +6555,7 @@
   </path>
   <!-- Packet Loopback incallmusic input -->
   <path name="loopback_packet-incallmusic-mic">
-    <!-- AP Music RD0 -> CP Tx -->
-    <!--path name="route-rdma0-to-sifs4" />
-        <path name="route-sifs4-to-nsrc6" />
-        <path name="route-nsrc6-to-wdma7" />
-        <path name="route-sifs4-to-nsrc1-bridge" />
-        <path name="route-nsrc2-to-wdma2" /-->
+    <path name="dev-multi-mic"/>
   </path>
   <!-- Realtime Loopback Input -->
   <path name="realtimeloopback-mic">
@@ -6269,6 +6569,12 @@
   </path>
   <path name="realtimeloopback-bt-sco-headset-in">
     <path name="media-bt-sco-headset-in"/>
+  </path>
+  <path name="realtimeloopback-rvp-bt-sco-headset-in">
+    <path name="media-rvp-bt-sco-headset-in"/>
+  </path>
+  <path name="realtimeloopback-rvp-ext-bt-sco-headset-in">
+    <path name="media-rvp-ext-bt-sco-headset-in"/>
   </path>
   <path name="realtimeloopback-usb-headset-mic">
     <path name="media-usb-headset-mic"/>
